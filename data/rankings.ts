@@ -453,4 +453,73 @@ export const rankingPeriods: RankingPeriod[] = [
       }
     ]
   },
+  {
+    season: 2026,
+    period: "week-7",
+    label: "Week 7",
+    date: "2026-11-03",
+    order: 7,
+    rankings: [
+      {
+        ownerSlug: "alex-amadeo",
+        teamName: "Domestic Abusers",
+        note: "October 28 assessment: 7–0, another 159.32 and second in season points. Burrow, JSN, Higgins and Puka give this lineup multiple ways to win. Hall needs monitoring, while Mason offers a conditional answer if Jones misses time in Minnesota. The unbeaten record has substantial production behind it."
+      },
+      {
+        ownerSlug: "joel-wiggins",
+        teamName: "Amon Ra Doggin",
+        note: "October 28 assessment: The season scoring leader and best all-play record, with consecutive wins. Cousins proved the quarterback fallback existed; Lamar’s full practice is a positive new signal. Amon-Ra, Golden and Rice still require attention, and Tracy’s IR move costs depth. Second is supported, not guaranteed against every future injury report."
+      },
+      {
+        ownerSlug: "evan-decovich",
+        teamName: "Drunken Monkeys",
+        note: "October 28 assessment: 166.62 is a convincing response to two losses. Nix, Kyren, Gordon, Lamb and McBride supplied at least 19.80 each, with usable production outside the lineup too. Hurts’ absence still matters and Chase’s rest/ankle entry deserves tracking, but the remaining roster just demonstrated several answers. Alex is the immediate test."
+      },
+      {
+        ownerSlug: "jacob-loughman",
+        teamName: "The Dog",
+        note: "October 28 assessment: Two straight losses and 99.85 warrant a measured step down, not a demolition of the defending champion. Third in season points and 55–22 all-play still describe a strong team. McCaffrey’s hamstring, Pierce’s IR move and Gibbs/Kincaid uncertainty matter; the large Week 8 bye cluster is a separate temporary problem. Offering veterans for future value does not itself lower this ranking."
+      },
+      {
+        ownerSlug: "kyle-lucas",
+        teamName: "kylelucas28",
+        note: "October 28 assessment: The four-game winning run ended, but it remains evidence. This is mainly Deco reclaiming space after a major rebound. Cook returns from his bye, and Jeanty plus the quarterback options keep the foundation intact. Bowers, Moore and Waddle make the upcoming receiving decisions less comfortable. One loss does not erase four wins."
+      },
+      {
+        ownerSlug: "matt-choice",
+        teamName: "🏆 ’21",
+        note: "October 28 assessment: Fifth-highest score, loss to the weekly leader. Maye, Taylor and Flowers keep producing, while Pollard and Corum provide owned alternatives if Jones cannot play. McLaurin’s absence remains real; a new IR announcement does not count as additional damage. The 3–4 record is less persuasive than the actual scoring matchup this week."
+      },
+      {
+        ownerSlug: "dalton-speers",
+        teamName: "3rdDownConversionTherapy🏆",
+        note: "October 28 assessment: Three straight wins and 4–3 earn a modest move above Hutch. The latest 107.36 was still below the weekly median, and my all-play record is 36–41. I am improving without pretending the schedule has been an innocent bystander. The Week 8 byes thin the lineup; Gainwell’s hip absence makes the new depth conditional."
+      },
+      {
+        ownerSlug: "josh-paul",
+        teamName: "#TrustTheProcess",
+        note: "October 28 assessment: Three straight losses, but fifth in season points and 40–37 all-play. A 115.26 loss to Alex is a better performance than the record alone suggests. Brown, Smith and Warren need monitoring, and Kamara/Olave are on bye. This is a relative roster judgment above Hutch, not a prize for losing."
+      },
+      {
+        ownerSlug: "hutch-burns",
+        teamName: "hburns",
+        note: "October 28 assessment: 96.40 followed last week’s cruel 110.16 defeat. Allen and Shakir return from their bye, so the outlook improves immediately; Saquon, Egbuka and Diggs remain uncertain. Kyle and JP retain stronger season scoring profiles, while my three wins support a small separation. There is still enough here to reverse these arrows quickly."
+      },
+      {
+        ownerSlug: "brandon-reeve",
+        teamName: "brandonreeve",
+        note: "October 28 assessment: Two straight wins, 129.25 and a real win over a team on a four-game streak. Cooper and Loveland gave the receivers and tight ends substance beyond London. The season total now exceeds Jordan’s. Herbert offers a quarterback path while Stroud is off; McConkey’s participation helps, without establishing protocol clearance. This promotion has more than morale behind it."
+      },
+      {
+        ownerSlug: "jordan-vanroekel",
+        teamName: "jordo41",
+        note: "October 28 assessment: The current matchup evidence says 55.40; the older 54.40 does not change the assessment. Brandon has passed him in season scoring. Meyers and Charbonnet are worth watching, while Noel’s IR hurts the future stash. Five 2027 firsts are excellent assets. They are not a substitute for current Sunday points."
+      },
+      {
+        ownerSlug: "sam-munson",
+        teamName: "King Henry Hill",
+        note: "October 28 assessment: The first win gets the celebration it deserves. The ranking still reflects last place in points, 1–6 and 10–67 all-play. Judkins and Wilson provided a useful foundation this week; Seattle’s potential returns and Tate/Washington’s injury reports complicate repeating it. Beating Jacob through the bye squeeze would supply the next piece of evidence."
+      }
+    ]
+  },
 ];

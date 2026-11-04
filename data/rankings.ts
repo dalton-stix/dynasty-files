@@ -522,4 +522,73 @@ export const rankingPeriods: RankingPeriod[] = [
       }
     ]
   },
+  {
+    "season": 2026,
+    "period": "week-8",
+    "label": "Week 8",
+    "date": "2026-11-04",
+    "order": 8,
+    "rankings": [
+      {
+        "ownerSlug": "alex-amadeo",
+        "teamName": "Domestic Abusers",
+        "note": "8–0, 1,205.24 points and 70–18 all-play. The league-leading result now comes with both league-leading scoring measures. Burrow/Higgins drove the latest ceiling, and Swift, Puka and JSN made it broad. Hall’s possible return would add another option; it is not required to justify first place. Joel gets the next attempt."
+      },
+      {
+        "ownerSlug": "joel-wiggins",
+        "teamName": "Amon Ra Doggin",
+        "note": "Three straight wins, 6–2, second in points and 68–20 all-play. Lamar’s new injury lowers the healthy-roster ceiling, but Lawrence actually started for 26.64 and Cousins supplied 34.58 outside the lineup. Those alternatives and the team’s sustained production keep Joel second. Alex makes the margin for error very small."
+      },
+      {
+        "ownerSlug": "jacob-loughman",
+        "teamName": "The Dog",
+        "note": "148.75 through the bye squeeze is a convincing rebound. Mahomes, Gibbs, Kincaid and the Keenan addition demonstrated usable depth. He is third in points and 65–23 all-play, with Kittle and Houston players back on the schedule. CMC remains a medical question, and Henry’s quarterback environment has changed. The team that just played earned this advance."
+      },
+      {
+        "ownerSlug": "kyle-lucas",
+        "teamName": "kylelucas28",
+        "note": "Five wins in six games and 142.68 immediately after the streak ended. Bowers, Cook and Dak supplied a reliable base, with Moore and Waddle contributing. Kyle earns the move above Deco on recent results and current weekly strength despite trailing him in season points. Stafford/Deebo need monitoring, but Dak is an owned answer."
+      },
+      {
+        "ownerSlug": "evan-decovich",
+        "teamName": "Drunken Monkeys",
+        "note": "Three losses in four games, 118.00 and the unsettled quarterback usage make the current case less persuasive than Jacob’s rebound and Kyle’s five-of-six run. Nix remains owned, and the receiver/TE depth is still excellent. Watson’s role needs verification. Fifth reflects a crowded strong tier; drawing Alex’s 192.80 is only one part of the story."
+      },
+      {
+        "ownerSlug": "dalton-speers",
+        "teamName": "3rdDownConversionTherapy🏆",
+        "note": "Four straight wins, 132.11 and 5–3 earn a move above Matt. The scoring profile is sixth and all-play is exactly 44–44, so there is a limit to the celebration. Nabers and the Houston options return from byes, but Ferguson’s ankle leaves a tight-end concern and a Hall return could reduce Allen’s workload."
+      },
+      {
+        "ownerSlug": "hutch-burns",
+        "teamName": "hburns",
+        "note": "Hutch scored fifth-highest this week at 130.43 and ranks seventh in season points. A core of Allen, Hubbard, Chase Brown and Saquon gives him a stronger current case than the other 3–5 teams despite three consecutive losses. Loop’s IR move requires a kicker solution; Warren is on bye and Egbuka remains uncertain."
+      },
+      {
+        "ownerSlug": "matt-choice",
+        "teamName": "🏆 ’21",
+        "note": "The third straight loss came against the third straight strong opponent: Alex, Deco, Joel. Maye and Pollard produced, and Taylor/Corum/Jones remain owned options, with Pollard off this week. Flowers’ changed quarterback situation and the existing McLaurin loss complicate the receivers. Matt has outscored JP over the last three weeks and did again in Week 8, keeping him narrowly ahead despite the different latest results."
+      },
+      {
+        "ownerSlug": "josh-paul",
+        "teamName": "#TrustTheProcess",
+        "note": "The win ends a three-game slide. Scoring 95.24 against 55.84 does not automatically improve the underlying case, particularly with Brown and Smith still awaiting verified return news. Kamara and Olave are back on the schedule, Price actually returned, and Goff remains an option. Hutch’s stronger latest performance moves past; Matt’s recent scoring edge keeps this close. The process has a win and more work."
+      },
+      {
+        "ownerSlug": "jordan-vanroekel",
+        "teamName": "jordo41",
+        "note": "71.89 is not a winning standard, but Tuten’s 31.18 is real upside and Jordan has moved ahead of Brandon in season scoring. Charbonnet is back, Montgomery returns to the schedule and the quarterback options now include Penix. Tuten/Meyers need Thursday decisions, Evans is conditional and Metcalf is on bye. This small relative move reflects Brandon’s new losses as well as Jordan’s available paths forward."
+      },
+      {
+        "ownerSlug": "brandon-reeve",
+        "teamName": "brandonreeve",
+        "note": "55.84 ended two straight wins, and Love/Harvey IR moves materially reduce the running-back options. Allgeier is already owned and gives the roster a real answer; Hampton and returning-to-the-schedule Stroud also matter. Skattebo is still day-to-day. I can acknowledge that the low total came with genuine injuries while moving the current team below Jordan. The previous wins stay on the record."
+      },
+      {
+        "ownerSlug": "sam-munson",
+        "teamName": "King Henry Hill",
+        "note": "The 81.77 loss leaves Sam 1–7, last in points and 12–76 all-play. Darnold and Hockenson produced; the running-back slots did not. Henderson’s recovery, Conner’s absence and Seattle’s returning backs all affect the route to a better lineup. The rebuilding pieces still have future interest, but these rankings assess the team available to compete now. Jordan is the next chance to change the evidence."
+      }
+    ]
+  },
 ];

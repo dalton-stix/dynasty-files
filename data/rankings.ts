@@ -591,4 +591,73 @@ export const rankingPeriods: RankingPeriod[] = [
       }
     ]
   },
+  {
+    "season": 2026,
+    "period": "week-9",
+    "label": "Week 9",
+    "date": "2026-11-12",
+    "order": 9,
+    "rankings": [
+      {
+        "ownerSlug": "alex-amadeo",
+        "teamName": "Domestic Abusers",
+        "note": "I’m keeping Alex first by a smaller margin. He’s 8–1, leads Joel by 51.05 season points and still scored 153.56 the day the streak ended. Burrow has 90.50 over the last two games. Puka’s injury is the best argument for changing this order. Higgins and JSN are a pretty good answer, and Hall’s 11.40 outside the Week 9 lineup gives Alex an option while Swift sits out Chicago’s bye."
+      },
+      {
+        "ownerSlug": "joel-wiggins",
+        "teamName": "Amon Ra Doggin",
+        "note": "Four straight wins, the latest against No. 1, and a share of the all-play lead. Walker, Golden and Javonte put up 90.64 between them this week. I’d have a much easier time promoting Joel if Jacobs were healthy. Lawrence has held the quarterback spot together through Lamar’s absence. Joel has a shot at first on the merits, which I imagine he prefers to having the guy who picked him seventh explain the process."
+      },
+      {
+        "ownerSlug": "jacob-loughman",
+        "teamName": "The Dog",
+        "note": "Third in points, 72–27 all-play and two wins in a row. CMC returned for 23.14 and Boutte provided another 28.50 outside the starters. Mahomes’ elbow is the immediate concern. Shough scored 22.50 for New Orleans and is on Jacob’s taxi in this morning’s snapshot. That gives the champ a decision to make if Mahomes misses time. The rest of the lineup can carry its share either way."
+      },
+      {
+        "ownerSlug": "evan-decovich",
+        "teamName": "Drunken Monkeys",
+        "note": "Two of Deco’s last three scores are 166.62 and 150.66. When Lamb and Chase have games like this, it takes a fairly unusual opponent to keep up. Deco moves back ahead of Kyle at 6–3 with 64–35 all-play. Stevenson’s knee and Michael Wilson’s season-ending injury thin the depth. Nix’s bye gives the new Rodgers pickup a chance to matter immediately."
+      },
+      {
+        "ownerSlug": "dalton-speers",
+        "teamName": "3rdDownConversionTherapy🏆",
+        "note": "Five straight wins finally get me into the top five. Love, Watson and Irving accounted for 101.71 this time. I’m fifth in season points with a 54–45 all-play record, one game worse there than Kyle. I’ve earned the move on recent scoring. Bucky’s bye, Pickens’ health and the switch to Waller at tight end leave plenty for me to get wrong against Alex."
+      },
+      {
+        "ownerSlug": "kyle-lucas",
+        "teamName": "kylelucas28",
+        "note": "Dak, Cook and Bowers gave Kyle 68.47 in a ten-point loss. He has won five of seven. I moved two 6–3 teams past him because one just put up 150.66 behind two elite receivers and the other has won five straight. Kyle still has a two-game cushion over seventh and a usable Pittsburgh defense while Chicago sits. Waddle’s concussion and the Raiders’ change at quarterback matter to how quickly he can close the gap."
+      },
+      {
+        "ownerSlug": "matt-choice",
+        "teamName": "🏆 ’21",
+        "note": "Matt has scored at least 100 in each of his last four losses. His latest 119.80 beat six of the other eleven scores, and he leads the five 3–6 teams in both points and all-play. Maye, Taylor and Tet give him a foundation, and Douglas, Corum and the kicker all contributed this week. I’m moving him ahead of Hutch. I’m also quite happy to have played him already."
+      },
+      {
+        "ownerSlug": "josh-paul",
+        "teamName": "#TrustTheProcess",
+        "note": "Bijan and Price gave JP two productive running-back slots, and Olave put up 15.05. Two straight team totals under 100 temper my enthusiasm. He edged Hutch 98.62–94.01 this week and leads him by 2.27 season points. His all-play edge is 46–53 to 43–56. I also prefer JP’s receiving options this week. Brown’s status for New England and Smith’s Philadelphia bye are separate lineup problems. JP gets a chance to defend eighth directly this week."
+      },
+      {
+        "ownerSlug": "hutch-burns",
+        "teamName": "hburns",
+        "note": "I moved Hutch up last week because 130.43 deserved credit in a loss. The fourth straight defeat came with 94.01. He still has Allen, Hubbard, Chase Brown and a returning-from-bye Warren. At 43–56 all-play he’s slipped behind Matt and JP, and the Week 10 byes hit his receivers, tight ends and Barkley all at once. A good game against JP would settle more than an argument about close margins."
+      },
+      {
+        "ownerSlug": "brandon-reeve",
+        "teamName": "brandonreeve",
+        "note": "Three wins in four weeks, including Kyle and Hutch. Stroud’s 47.52 makes this a dangerous team to draw, and Brandon has overtaken Jordan in season points. The injuries at running back still matter. Allgeier and Singletary are on hand, Skattebo participated fully Tuesday, and Kaleb Johnson is on Brandon’s current taxi. The opening at defense needs filling before Sunday."
+      },
+      {
+        "ownerSlug": "jordan-vanroekel",
+        "teamName": "jordo41",
+        "note": "The standings award Jordan the same win anybody else gets. My rankings also have to account for 78.16, the week’s second-lowest score, and Brandon beating Hutch with 119.25. Penix, Tuten and Charbonnet give Jordan some options, and Metcalf comes off Pittsburgh’s bye. Wilson and Evans still need health updates. I like the five 2027 firsts a lot more than I like trying to cover Kyle with this week’s receivers."
+      },
+      {
+        "ownerSlug": "sam-munson",
+        "teamName": "King Henry Hill",
+        "note": "Kiner’s 12.14 helped. Tennessee and Pittsburgh are back from bye, but Sam still needs news on Tate’s shoulder and Pittman’s return from NFL IR. Sam is still 1–8, last in points, and his leading scorer against Jordan was McPherson. A new quarterback decision arrives with Watson on the roster and McCarthy on taxi. Matt is coming off four straight losses, but Sam needs considerably more than 58.64 to make that stretch last another week."
+      }
+    ]
+  },
 ];

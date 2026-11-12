@@ -69,13 +69,22 @@ export const hallOfShameEntries: HallOfShameEntry[] = [
     description: [
       "On October 15, Speers added Pat Freiermuth and dropped Jake Ferguson, then told the league chat, ‘I didn’t mean to drop Ferg.’ Jacob prepared for a bidding war. Speers appealed to the Supreme Leader.",
       "The commissioner removed Freiermuth and restored Ferguson. Speers then added Freiermuth again, this time dropping Dohnte Meyers. Freiermuth scored 2.60 in the Week 6 lineup; Ferguson scored 2.80 outside it.",
-      "Two tight ends. Several transactions. One government intervention."
+      "Two tight ends. Several transactions. One government intervention.",
+      "Week 9 update — November 11, 2026: Ferguson started for zero, zero and 9.60 in Weeks 7–9 after the commissioner restored him. He caught a touchdown against the Colts before a knee injury ended his Week 9 game. Dallas said Monday it expected him to miss multiple weeks. At 2:04 a.m. Central on November 11, Speers’ successful $9 Darren Waller waiver claim dropped Ferguson again.",
     ],
     links: [
       {
         label: "Week 6: The League Discovers Ctrl+Z.",
         href: "/issues/2026/week-6"
-      }
+      },
+      {
+        label: "The Week 9 results",
+        href: "/issues/2026/week-9"
+      },
+      {
+        label: "Cowboys medical update, November 9",
+        href: "https://www.dallascowboys.com/news/cowboys-injury-roundup-tough-decisions-ahead-as-ferguson-locke-others-get-bad-news"
+      },
     ]
   },
 ];

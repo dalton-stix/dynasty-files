@@ -7,6 +7,7 @@ const NAV_LINKS = [
   { href: "/league", label: "The League" },
   { href: "/champions", label: "Champions" },
   { href: "/power-rankings", label: "Power Rankings" },
+  { href: "/playoff-race", label: "Playoff Race" },
   { href: "/receipts", label: "Receipts" },
   { href: "/hall-of-shame", label: "Hall of Shame" },
 ];
@@ -29,7 +30,8 @@ export default function Header() {
       </Container>
       <div className="border-t border-paper-line bg-paper-raised">
         <Container>
-          <nav className="scrollbar-none -mx-4 flex gap-6 overflow-x-auto px-4 py-3 text-sm whitespace-nowrap sm:mx-0 sm:justify-center sm:gap-8 sm:px-0">
+          <nav aria-label="Main navigation" className="scrollbar-none -mx-4 overflow-x-auto px-4 py-3 sm:mx-0 sm:px-0">
+            <div className="flex w-max min-w-full gap-6 text-sm whitespace-nowrap sm:justify-center sm:gap-8">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
@@ -39,6 +41,7 @@ export default function Header() {
                 {link.label}
               </Link>
             ))}
+            </div>
           </nav>
         </Container>
       </div>

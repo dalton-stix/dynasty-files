@@ -660,4 +660,73 @@ export const rankingPeriods: RankingPeriod[] = [
       }
     ]
   },
+  {
+    season: 2026,
+    period: "week-10",
+    label: "Week 10",
+    date: "2026-11-18",
+    order: 10,
+    rankings: [
+      {
+        ownerSlug: "alex-amadeo",
+        teamName: "Domestic Abusers",
+        note: "He’s 9–1, leads the league in points and all-play, and just scored 153.48 without Puka. Jacob has made the argument much louder. Alex has supplied ten weeks of evidence, including three straight scores above 150. The Seattle and Rams byes complicate this week’s depth, but Swift and Odunze return to the schedule."
+      },
+      {
+        ownerSlug: "jacob-loughman",
+        teamName: "The Dog",
+        note: "235.98, three straight wins and second in season scoring. His season points and 83–27 all-play now put him ahead of or level with Joel, and the healthy McCaffrey–Gibbs–Henry group just made a fairly convincing presentation. Hutch gets the next appointment. My preseason No. 2 has found the office again."
+      },
+      {
+        ownerSlug: "joel-wiggins",
+        teamName: "Amon Ra Doggin",
+        note: "Deco beat him, and I’m keeping that result in the rationale. Joel still leads Deco by 78.88 points and twelve all-play wins through ten games. Lawrence and Amon-Ra remain productive, but Jacobs and Walker’s health have turned the running-back depth into a weekly decision. Jacob’s leap pushes Joel down one spot."
+      },
+      {
+        ownerSlug: "evan-decovich",
+        teamName: "Drunken Monkeys",
+        note: "Chase, Lamb and Jefferson supplied 65.95, Gordon delivered in an actual start, and Deco beat Joel while leaving defense empty. Nix returns from bye. The receiver group gives him a real case for third, and another strong week would help answer Joel’s season-long scoring advantage. The missing position gets its own mention elsewhere."
+      },
+      {
+        ownerSlug: "kyle-lucas",
+        teamName: "kylelucas28",
+        note: "174.63 moves Kyle past me on season points, and his all-play lead grows to 65–45 versus my 60–50. Emmett Johnson’s 34.86 counted. Dak, Cook and Deebo did the rest. Bowers’ ankle is the immediate problem, but I can acknowledge that and still move up the team that just scored 174."
+      },
+      {
+        ownerSlug: "dalton-speers",
+        teamName: "3rdDownConversionTherapy🏆",
+        note: "Pickens gave me 41.75 and I still lost by 28.29. The five-game streak ends. Bucky returns from bye, but Marks, Harrison and Addison bring health concerns while Green Bay sits out. Sixth is supported by the season scoring and all-play. I would like the standings to stop agreeing with it."
+      },
+      {
+        ownerSlug: "hutch-burns",
+        teamName: "hburns",
+        note: "145.90 ends the four-game losing streak and puts Hutch above Matt and JP in points and all-play. He did it during the big Eagles/Bucs bye. Barkley, Egbuka, Godwin and Goedert are back on the schedule, giving him more options against Jacob. There are worse times to get reinforcements."
+      },
+      {
+        ownerSlug: "matt-choice",
+        teamName: "🏆 ’21",
+        note: "He won with 95.91, and Hutch scored nearly fifty more. Maye’s injury makes the next four games harder to project, with Murray unavailable in Week 10 and Bryce Young on taxi in this morning’s snapshot. Taylor, Pollard and Jones give Matt a way to compete. He needs the quarterback plan settled before facing Kyle."
+      },
+      {
+        ownerSlug: "josh-paul",
+        teamName: "#TrustTheProcess",
+        note: "Three straight scores below 100, a 49.49-point loss to Hutch and a 3–7 record. Goff scored 29.50, so the latest problem spread well beyond quarterback. Bijan and Price have byes, Brown has a fresh hamstring concern, and Smith’s return to the schedule comes with a health check. Joel is a difficult place to fix all of that at once."
+      },
+      {
+        ownerSlug: "brandon-reeve",
+        teamName: "brandonreeve",
+        note: "He scored 118.93. Losing to 235.98 tells me more about the opponent than it does about a collapse here. Skattebo and Hampton combined for 47.90, which is progress after the running-back injuries. Atlanta’s bye and the receiving depth still matter. Jordan gives him a much more reasonable scoring target."
+      },
+      {
+        ownerSlug: "jordan-vanroekel",
+        teamName: "jordo41",
+        note: "99.02 is his best total in three weeks, and it still ranked ninth this week. Tuten, Wilson and Metcalf contributed. Mayfield’s lower-leg injury and Montgomery’s potential return shape the next lineup, with several other options on bye. The five 2027 firsts remain valuable. This ranking is about the games before he gets to use them."
+      },
+      {
+        ownerSlug: "sam-munson",
+        teamName: "King Henry Hill",
+        note: "Watson improved the quarterback score to 24.02. The total still stopped at 77.73, and Sam is eliminated. Cleveland and New England’s byes hit several of the players he just started. McCarthy is on his current taxi, and the remaining healthy options will need to carry a spoiler attempt against Alex."
+      }
+    ]
+  },
 ];

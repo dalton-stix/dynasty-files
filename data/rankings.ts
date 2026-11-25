@@ -729,4 +729,73 @@ export const rankingPeriods: RankingPeriod[] = [
       }
     ]
   },
+  {
+    season: 2026,
+    period: "week-11",
+    label: "Week 11",
+    date: "2026-11-25",
+    order: 11,
+    rankings: [
+      {
+        ownerSlug: "jacob-loughman",
+        teamName: "The Dog",
+        note: "Four straight wins, the season points lead, the best all-play record and 396.28 in two weeks. Henry was cleared after his evaluation. Mahomes, Gibbs, McCaffrey, Henry, Collins and Kittle give this lineup enough ways to hurt you that choosing the main concern becomes a clerical task. Alex still owns the better record. Jacob gets my top spot."
+      },
+      {
+        ownerSlug: "alex-amadeo",
+        teamName: "Domestic Abusers",
+        note: "Ten wins in eleven games and a two-game lead deserve respect. Puka's surgery and Wan'Dale's season-ending news change the receiver outlook, while Seattle has not yet cleared Darnold. JSN is past his bye, Burrow and Hall just supplied 45.16, and this is still a title contender. I am moving him one place based on the current roster picture, not pretending a 10–1 team suddenly needs saving."
+      },
+      {
+        ownerSlug: "evan-decovich",
+        teamName: "Drunken Monkeys",
+        note: "Three straight wins, a clinched berth and a Pollard purchase that contributed immediately. Kyren has no designation tonight. Chase, Lamb, Jefferson and McBride remain a fairly rude set of receiving options. The backfield has more usable choices than it did a week ago, and this time the defense position participated. I preferred him when that was optional."
+      },
+      {
+        ownerSlug: "kyle-lucas",
+        teamName: "kylelucas28",
+        note: "174.63 followed by 163.35. Dak has supplied 91.96 across those two games, and Emmett Johnson has supplied 60.00 in the flex. Walker being out keeps Johnson relevant again. Bowers remains unresolved, so I am not describing a flawless lineup. I am describing one that just scored 163.35 with his zero. Kyle moves up before the Alex–Deco–Joel closing exam."
+      },
+      {
+        ownerSlug: "joel-wiggins",
+        teamName: "Amon Ra Doggin",
+        note: "He is clinched, third in season scoring and second among these three 8–3 teams in PF. The 0.28 win counts in full. My concern is the immediate lineup: Walker is out, Dobbins is suspended, Jacobs is questionable tonight and Adams is not ready. Lawrence, Amon-Ra, Rice, Kelce and Javonte still supply plenty of resistance. This is an availability-driven move, and healthy reinforcements would change the argument."
+      },
+      {
+        ownerSlug: "dalton-speers",
+        teamName: "3rdDownConversionTherapy🏆",
+        note: "Two losses in a row, sixth in the standings, sixth here. Pickens and Irving have been doing actual work. Mitchell finally contributed 4.50 to the score I can use. I have a two-game cushion and a schedule that offers opportunities, but the next win needs to happen on the field instead of inside the odds model."
+      },
+      {
+        ownerSlug: "hutch-burns",
+        teamName: "hburns",
+        note: "He followed 145.90 with 105.78 and met Jacob. That matchup was unpleasant without being a reason to erase the roster. Barkley and Goedert have no final Thanksgiving designation, and Hubbard just scored 29.16. Hutch leads Matt by only 12.53 season points. Jordan first, then their direct meeting; the comeback requires considerably more than my favorable paragraph."
+      },
+      {
+        ownerSlug: "matt-choice",
+        teamName: "🏆 ’21",
+        note: "131.59 was the third-best score. Coleman’s 35.82 and Young’s 21.12 gave the lineup real production while the Maye outlook remained uncertain. Pollard is gone for two future seconds. Matt leads Hutch 347.30–345.69 over their last three weeks; Hutch leads by 12.53 over the season. They remain close, and their Week 13 meeting will be more useful than me arguing about a one-place distinction."
+      },
+      {
+        ownerSlug: "josh-paul",
+        teamName: "#TrustTheProcess",
+        note: "Adding Hill for 17.08 and losing by 0.28 is a strong argument for taking a walk before reopening the app. JP is behind Brandon on record but still 192.82 ahead of him in season points. His playoff path is now three wins, help and a tiebreak. Jacob is first. I’m leaving the stronger scoring profile above Brandon rather than confusing the standings with this list."
+      },
+      {
+        ownerSlug: "brandon-reeve",
+        teamName: "brandonreeve",
+        note: "93.34 was enough this time. Stroud and McConkey supplied 47.39, and the win puts him above JP in the standings. Herbert’s protocol matters beyond the quarterback slot because McConkey and Hampton share that offense. Matt is the immediate test; Alex and Deco follow. Brandon’s schedule has been extremely committed to giving this newsletter material."
+      },
+      {
+        ownerSlug: "jordan-vanroekel",
+        teamName: "jordo41",
+        note: "Geno and Santos arrived for free and contributed 33.12. Jordan still finished at 87.30. His mathematical chance survives, but it requires a sweep, three Speers losses and a huge points turnaround. Tuten's aggravation adds another check. The roster can still spoil Hutch’s week without my pretending the larger road is comfortable."
+      },
+      {
+        ownerSlug: "sam-munson",
+        teamName: "King Henry Hill",
+        note: "The new Brissett–Demercado–Carolina combination counted for 30.20. Sam still finished last for the week and is 1–10. Pittman's return window is a possibility to monitor, not an activation I can announce. The remaining Deco–Joel–Speers schedule gives him influence over byes and qualification. It does not yet give me a reason to move him up."
+      }
+    ]
+  },
 ];

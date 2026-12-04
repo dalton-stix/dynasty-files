@@ -798,4 +798,73 @@ export const rankingPeriods: RankingPeriod[] = [
       }
     ]
   },
+  {
+    season: 2026,
+    period: "week-12",
+    label: "Week 12",
+    date: "2026-12-04",
+    order: 12,
+    rankings: [
+      {
+        ownerSlug: "jacob-loughman",
+        teamName: "The Dog",
+        note: "Losing with the week's third-best score does not erase 540.45 across three games or the league-leading 1,793.60 season total. Gibbs scored 49.38 and JP still found a way past him. Henry's bye and the receiver health checks matter for Week 13, but Mahomes, Gibbs and McCaffrey keep the defending champion at the top. The record took a hit; the ceiling did not disappear."
+      },
+      {
+        ownerSlug: "alex-amadeo",
+        teamName: "Domestic Abusers",
+        note: "Still 10–2, still a win or tie from a bye, still capable of producing 131.28 through a growing list of medical questions. JSN and Swift delivered; Evans is now here, and Milton supplies another quarterback option while Burrow and Purdy remain checks. Kyle earned the win. Alex has earned enough season-long credit to survive an 8.49-point loss without an evacuation order."
+      },
+      {
+        ownerSlug: "kyle-lucas",
+        teamName: "kylelucas28",
+        note: "Three consecutive wins, 477.75 points across them and a clinching result against the league leader. He found 17.05 from Mayer exactly when it counted. That earns a move up. The Week 13 Raiders bye and possible Walker return make Deco a difficult immediate assignment, but I am not treating a scheduled week off as if it erases the football Kyle has just played."
+      },
+      {
+        ownerSlug: "evan-decovich",
+        teamName: "Drunken Monkeys",
+        note: "Four straight wins and a 9–3 record. This is Kyle passing him on the strength of that run and the Alex win, not a claim Deco has suddenly become bad. Stevenson scored 42.44 outside the lineup, Pollard supplies another option, and Lamb, Jefferson and McBride keep giving him ways to win through a poor quarterback day. I still like him against Kyle's thinner Week 13 lineup. Rankings can contain more than one week's calendar."
+      },
+      {
+        ownerSlug: "joel-wiggins",
+        teamName: "Amon Ra Doggin",
+        note: "Javonte's 35.12 and Amon-Ra's 20.85 kept the depleted version competitive. Walker's full practices and Dobbins' reinstatement offer real improvement; Jacobs still needs his practice test, and Adams is not returning to practice this week. Joel has already qualified. The important December question is how much of his roster gets to attend with him."
+      },
+      {
+        ownerSlug: "dalton-speers",
+        teamName: "3rdDownConversionTherapy🏆",
+        note: "Irving and a free defense ended the losing streak. The 127.90 also left plenty to improve, beginning with 10.65 combined from Daniels and Waller. Harrison and Marks actually returned, Watson still needs concussion clearance, and my new kicker has an immediate use with Shrader on bye. The playoff position is comfortable; that is different from being able to coast through JP."
+      },
+      {
+        ownerSlug: "matt-choice",
+        teamName: "🏆 ’21",
+        note: "170.46 deserves more than a sympathetic paragraph about the schedule. Corum, Taylor and Young drove the weekly high, and Matt passed Hutch in season points. The immediate problem is that Taylor and Flowers are on bye, Strange has a concussion and the season now requires two wins. The team earned this promotion. Its Week 13 availability did not do it any favors."
+      },
+      {
+        ownerSlug: "josh-paul",
+        teamName: "#TrustTheProcess",
+        note: "The playoff route is gone. The ability to ruin somebody else's week is very much operational. DeVonta, Bijan, Goff and Olave powered 168.62 against the champion. Brown's IR placement and the quarterback change behind Olave remain concerns, and one eruption does not erase the earlier low scores. It does make JP a substantially less appealing opponent than his eliminated label suggests."
+      },
+      {
+        ownerSlug: "hutch-burns",
+        teamName: "hburns",
+        note: "He won, stayed alive and still gets passed by two teams that showed more this week. Hubbard's 46 and Caleb's 30.54 supplied 76.54 of 119.15; Barkley and Goedert now carry fresh injuries, while Brooks' planned return could affect the Carolina backfield. Matt and JP forced their way up. Hutch gets an immediate chance to argue with the Matt part of that decision on the actual scoreboard."
+      },
+      {
+        ownerSlug: "brandon-reeve",
+        teamName: "brandonreeve",
+        note: "Stroud, Hampton and Allgeier combined for 69.38, but the other six positions supplied only 28.79. Loveland's knee injury creates another problem, although Barner is already on the roster. Herbert's protocol status remains relevant even with Stroud available. The playoff route has closed; the last two opponents are Alex and Deco, which is a useful assignment for anyone interested in creating a scene."
+      },
+      {
+        ownerSlug: "jordan-vanroekel",
+        teamName: "jordo41",
+        note: "The new Dart-and-pick package belongs to the longer plan. The current lineup scored 74.37 and suffered its third straight loss. Geno and Garrett are on bye, but Mayfield supplies a real quarterback alternative; Tuten's status still needs checking. Jacob and JP are left. There are future assets to discuss and two present opportunities to make somebody regret looking ahead."
+      },
+      {
+        ownerSlug: "sam-munson",
+        teamName: "King Henry Hill",
+        note: "Tate's 21.10 and Hockenson's 17.05 were useful in a 94.13-point week. Malik Washington's season-ending injury takes away another option, and Brissett's bye requires a quarterback plan. McCarthy is on the current taxi squad, so I am not pretending a promotion is automatically available or already made. Joel and I remain on the schedule. Spoiler work still counts as work."
+      }
+    ]
+  },
 ];

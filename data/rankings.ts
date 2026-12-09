@@ -867,4 +867,73 @@ export const rankingPeriods: RankingPeriod[] = [
       }
     ]
   },
+  {
+    season: 2026,
+    period: "week-13",
+    label: "Week 13",
+    date: "2026-12-09",
+    order: 13,
+    rankings: [
+      {
+        ownerSlug: "evan-decovich",
+        teamName: "Drunken Monkeys",
+        note: "Five straight wins, 148.53 this week and a tie for the best record. Jefferson, Chase, Lamb and McBride just supplied 100.15 by themselves. I moved Deco down last week; he responded with a 65.67-point win. Correction accepted. The Week 14 Lamb/McBride/Aubrey byes and the Kyren/Gordon health questions make Brandon a real test. This is a vote for the broader team, not a declaration that next week's lineup has already been submitted successfully."
+      },
+      {
+        ownerSlug: "jacob-loughman",
+        teamName: "The Dog",
+        note: "The 1,904.35 season points and 109–34 all-play record still lead everybody. Two straight losses mean I cannot keep treating that as immunity. Henry returns from his bye; Gibbs's ankle needs a real update. Jacob remains the scoring standard, but Jordan just demonstrated that the standard can lose by 5.49. The bye is gone. The title argument is not."
+      },
+      {
+        ownerSlug: "joel-wiggins",
+        teamName: "Amon Ra Doggin",
+        note: "Walker returned with 20.10, Jacobs also played, and Golden's 25.10 helped deliver the ninth win. Joel is second in all-play wins alongside Alex and still has a route to a bye. Javonte is off and Adams remains unavailable for practice, so this is not a completely repaired roster. It is a stronger room than the one we were monitoring two weeks ago, with something substantial left to win against Kyle."
+      },
+      {
+        ownerSlug: "alex-amadeo",
+        teamName: "Domestic Abusers",
+        note: "First in the standings, second in season points and coming off 57.35. I can hold all three facts at once. Purdy and Odunze supplied substantial production outside the historical starters, and Hall returns from his bye; the depth has not vanished. Higgins's warmup setback also deserves the actual context. Two straight defeats, including this one, still remove the automatic place near the top. Hutch is not an administrative formality."
+      },
+      {
+        ownerSlug: "kyle-lucas",
+        teamName: "kylelucas28",
+        note: "The three-game winning streak ended at 82.86. Jeanty comes back from the bye, but Bowers still needs clearance, Dowdle is in the protocol and Dak is now off. Ward provides the existing quarterback alternative. I am moving Kyle because the latest result and current availability changed the case, not pretending the preceding three wins never happened. Beating Joel would be a useful rebuttal with seeding consequences."
+      },
+      {
+        ownerSlug: "dalton-speers",
+        teamName: "3rdDownConversionTherapy🏆",
+        note: "Two straight wins and a playoff place after Love, Irving, Watson and Etienne did most of the heavy lifting. Daniels's MRI news is encouraging, and Love already showed the contingency plan works. Pickens is off this week. I am sixth in the standings and sixth here; qualifying does not entitle me to issue myself a promotion in the same document announcing it."
+      },
+      {
+        ownerSlug: "matt-choice",
+        teamName: "🏆 ’21",
+        note: "Two straight wins, Taylor and Flowers returning, and a playoff ceiling that disappeared despite doing his own part. Young is the usable quarterback alternative while Maye remains out of practice. Matt can beat somebody good; the timing has been considerably less cooperative. Jacob gets the final demonstration. I would not mistake an eliminated team for a team without an argument."
+      },
+      {
+        ownerSlug: "hutch-burns",
+        teamName: "hburns",
+        note: "This is a narrow move past JP, not a reward for losing the elimination game. Hutch has more season points, Allen remains the centerpiece, Barkley actually returned and Andrews is back from his bye. The lineup still needs to turn available production into a total. There is no remaining playoff path, but there is a very visible opportunity to complicate Alex's bye."
+      },
+      {
+        ownerSlug: "josh-paul",
+        teamName: "#TrustTheProcess",
+        note: "Last week's 168.62 became 81.11. The Goff/Bijan core still supports a higher season scoring base than the teams immediately below him, but Price's season-ending injury and Atlanta's quarterback change add uncertainty. JP has shown both the ceiling that beat Jacob and the floor that lost to me. Jordan gets to find out which version answers the door."
+      },
+      {
+        ownerSlug: "brandon-reeve",
+        teamName: "brandonreeve",
+        note: "A 55.92-point win over Alex deserves the lead story and a proper acknowledgment here. Allgeier, London, McConkey and Barner delivered, and the broader season still contains the league's third-lowest PF. I am retaining tenth on that larger sample, not deleting the win. Allgeier's bye makes the Deco sequel harder. A second straight demolition of the standings leaders would make this placement a very unpleasant thing for me to defend."
+      },
+      {
+        ownerSlug: "jordan-vanroekel",
+        teamName: "jordo41",
+        note: "Jordan beat the champion and had the week's third-highest score. Charbonnet's production and Seattle's changing backfield give the finale something concrete to build on. The season PF and 32–111 all-play record still keep him here for now. That is a ranking explanation, not a request that he stop causing problems. I am giving him another opportunity below."
+      },
+      {
+        ownerSlug: "sam-munson",
+        teamName: "King Henry Hill",
+        note: "Tate's 30.20 and Emanuel Wilson's 12.82 were real positives. Stafford filled the quarterback slot, and there is useful young production to follow. The record is 1–12 and twelfth is fixed. Sam's final assignment is to play me, which gives him the rare opportunity to improve his week and the entertainment value of next week's introduction simultaneously."
+      }
+    ]
+  },
 ];

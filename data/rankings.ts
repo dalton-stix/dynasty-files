@@ -936,4 +936,73 @@ export const rankingPeriods: RankingPeriod[] = [
       }
     ]
   },
+  {
+    season: 2026,
+    period: "week-14",
+    label: "Week 14 · Final regular season",
+    date: "2026-12-16",
+    order: 14,
+    rankings: [
+      {
+        ownerSlug: "evan-decovich",
+        teamName: "Drunken Monkeys",
+        note: "I had him first in August. He’s first in December. Please spend as much time on this one as you spent on Joel. Six straight wins, 11–3, 104–50 all-play and the top seed. His three starting receivers this afternoon are Chase, Jefferson and Lamb. McBride is back from bye. If you’re going to lose Kraft for the season, it helps to have the guy who already counted for 196.48."
+      },
+      {
+        ownerSlug: "joel-wiggins",
+        teamName: "Amon Ra Doggin",
+        note: "Ten wins, third in points and a share of second in all-play. Only two teams got through fourteen weeks without dipping under a hundred. Joel’s worst Sunday was worth 108.75, and even then he found a man willing to score 108.47. The two guys below him have both lost three straight. I’ll take Joel’s floor."
+      },
+      {
+        ownerSlug: "jacob-loughman",
+        teamName: "The Dog",
+        note: "He led us in points, all-play and the number of occasions I’ve checked the Lions’ injury report this week. His 2,022.78 beat the next guy by 112.95. Three straight losses cost him a place here. If you’d like to know how seriously I take the fall from second to third, I just picked him to end my season."
+      },
+      {
+        ownerSlug: "alex-amadeo",
+        teamName: "Domestic Abusers",
+        note: "I can’t put a guy who averaged 99.14 over his last three any higher today. I can’t put Matt ahead of a guy who won his first eight and finished second in points either. Alex got both the bye and a free weekend to see what his $27 investment in Sean Tucker actually buys."
+      },
+      {
+        ownerSlug: "matt-choice",
+        teamName: "🏆 ’21",
+        note: "Matt finished a game short of the field, went 84–70 all-play and scored 438.68 in the last three weeks. That’s better than anybody still alive over those three games. He passed Kyle and me on the way out. I suspect he’d trade both spots for the chance to play one of us."
+      },
+      {
+        ownerSlug: "dalton-speers",
+        teamName: "3rdDownConversionTherapy🏆",
+        note: "Nine wins. Sixth in points. Three straight wins to finish, and I needed ten fingers to count down to my score this week. Bucky led my team in scoring and might be done playing football. I’ve gone from Waller to Strange to Tremble in four days. I think I’ve been pretty fair to myself here."
+      },
+      {
+        ownerSlug: "kyle-lucas",
+        teamName: "kylelucas28",
+        note: "Fifth in points, 89–65 all-play and the guy who put 163.35 on Matt when Matt really needed him to behave. The last two totals were 82.86 and 115.72. That’s how you end up seventh on a list written by a guy you beat by 21.05. Dak coming back and Bowers getting another crack at Kelce make him my upset pick anyway."
+      },
+      {
+        ownerSlug: "hutch-burns",
+        teamName: "hburns",
+        note: "Scored 30.18 more than he allowed, finished 6–8 and beat the two seed by 44.73 on the way out. The Allen, Hubbard and Chase Brown combination just came within 0.51 of beating Alex by itself. He made a convincing argument for a fifteenth regular-season game."
+      },
+      {
+        ownerSlug: "josh-paul",
+        teamName: "#TrustTheProcess",
+        note: "The record says eleventh. The points say ninth. He went 71–83 all-play, two wins behind Hutch and 25 ahead of Brandon. His opponents scored 1,828.34. We’ve spent a lot of time asking JP to trust the process. I’d like to see the process play a little defense."
+      },
+      {
+        ownerSlug: "jordan-vanroekel",
+        teamName: "jordo41",
+        note: "Back-to-back wins over the defending champ and JP. He saved his season high for the last game, needed all but 1.45 of it and got out of here with five firsts. If I told you what the last two Sundays looked like without telling you the owner, how many guesses would it take you to get to Jordan?"
+      },
+      {
+        ownerSlug: "brandon-reeve",
+        teamName: "brandonreeve",
+        note: "He beat Alex by 55.92, followed it with 125.36 against Deco and went down a spot anyway. Take it up with Jordan. Brandon wins the season points argument between them by 67.16. I’m giving Jordan the edge for beating two straight opponents, including the league’s leading scorer."
+      },
+      {
+        ownerSlug: "sam-munson",
+        teamName: "King Henry Hill",
+        note: "Sam’s high for the season was 102.92. My low was 103.00. You could’ve given Sam his best Sunday and me my worst and he’d still have lost by eight hundredths. The encouraging part was watching Carnell Tate get to 74.00 in three weeks. Sam has the first pick and a receiver I’d be calling him about if I could get Jordan to answer the phone."
+      }
+    ]
+  },
 ];

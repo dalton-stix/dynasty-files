@@ -158,3 +158,25 @@ body {
 .article-body img {
   border-radius: 2px;
 }
+
+/* Keep all three rounds of the rookie board visible together on phones. */
+@media (max-width: 560px) {
+  .article-body #draft ~ div.overflow-x-auto table {
+    table-layout: fixed;
+    font-size: clamp(0.69rem, 3.25vw, 0.875rem);
+  }
+
+  .article-body #draft ~ div.overflow-x-auto :is(th, td) {
+    text-align: center;
+    padding: 0.6rem 0.1rem;
+    line-height: 1.35;
+  }
+
+  .article-body #draft ~ div.overflow-x-auto th:first-child {
+    width: 15%;
+  }
+
+  .article-body #draft ~ div.overflow-x-auto th:nth-child(2) {
+    width: 22%;
+  }
+}

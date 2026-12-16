@@ -4,7 +4,7 @@ import remarkGfm from "remark-gfm";
 import type { Issue } from "@/lib/types";
 import { formatDate } from "@/lib/format";
 import { getPreviousIssue } from "@/lib/issues";
-import { mdxComponents } from "@/components/mdx-components";
+import { bracketTag, issueSections, mdxComponents } from "@/components/mdx-components";
 import Container from "./Container";
 
 export default function IssueView({
@@ -16,6 +16,9 @@ export default function IssueView({
 }) {
   const { frontmatter } = issue;
   const previous = getPreviousIssue(issue);
+  const sections = issue.content.includes(bracketTag)
+    ? issueSections.filter(({ heading }) => !heading || issue.content.includes(`## ${heading}`))
+    : [];
 
   return (
     <article>
@@ -50,7 +53,23 @@ export default function IssueView({
           </div>
         ) : null}
 
-        <div className="mx-auto mt-10 h-px w-16 bg-gold-soft" />
+        {sections.length ? (
+          <nav aria-label="In this issue" className="mx-auto mt-8 flex max-w-2xl flex-wrap justify-center gap-2">
+            {sections.map(({ id, label }) => (
+              <a
+                key={id}
+                href={`#${id}`}
+                className={`rounded-full border px-3 py-2 text-sm transition-colors hover:border-gold hover:text-gold ${
+                  id === "bracket" ? "border-gold-soft text-gold" : "border-paper-line text-ink-muted"
+                }`}
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+        ) : (
+          <div className="mx-auto mt-10 h-px w-16 bg-gold-soft" />
+        )}
       </Container>
 
       <Container className="mt-10 sm:mt-14">

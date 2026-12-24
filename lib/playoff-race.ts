@@ -5,6 +5,7 @@ export type PlayoffSnapshot = {
   season: number;
   week: string;
   date: string;
+  revision?: string;
   byline?: string;
   issueTitle: string;
   issueHref: string;
@@ -64,6 +65,7 @@ export function getPlayoffSnapshots(issues: Issue[]): PlayoffSnapshot[] {
         season: issue.season,
         week: issue.frontmatter.week,
         date: issue.frontmatter.date,
+        revision: issue.frontmatter.revision,
         byline: issue.frontmatter.byline,
         issueTitle: issue.frontmatter.title,
         issueHref: `/issues/${issue.season}/${issue.slug}`,

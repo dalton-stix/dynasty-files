@@ -4,7 +4,8 @@ import remarkGfm from "remark-gfm";
 import type { Issue } from "@/lib/types";
 import { formatDate } from "@/lib/format";
 import { getPreviousIssue } from "@/lib/issues";
-import { bracketTag, issueSections, mdxComponents } from "@/components/mdx-components";
+import { issueSections, mdxComponents } from "@/components/mdx-components";
+import { findBracket } from "@/lib/championship-bracket";
 import Container from "./Container";
 
 export default function IssueView({
@@ -16,8 +17,10 @@ export default function IssueView({
 }) {
   const { frontmatter } = issue;
   const previous = getPreviousIssue(issue);
-  const sections = issue.content.includes(bracketTag)
-    ? issueSections.filter(({ heading }) => !heading || issue.content.includes(`## ${heading}`))
+  const headings = issue.content.split("\n").filter(line => /^#{2,3} /.test(line))
+    .map(line => line.replace(/^#+ /, "").toLowerCase());
+  const sections = findBracket(issue.content)
+    ? issueSections.filter(({ heading }) => !heading || headings.some(h => h.startsWith(heading.toLowerCase())))
     : [];
 
   return (
@@ -35,7 +38,7 @@ export default function IssueView({
               {frontmatter.subtitle}
             </p>
           ) : null}
-          <div className="mt-6 flex items-center justify-center gap-3 text-xs text-ink-faint uppercase">
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-ink-faint uppercase">
             {frontmatter.byline ? (
               <span>By {frontmatter.byline}</span>
             ) : null}
@@ -43,6 +46,7 @@ export default function IssueView({
             <time dateTime={frontmatter.date}>
               {formatDate(frontmatter.date)}
             </time>
+            {frontmatter.revision && <span>{frontmatter.revision}</span>}
           </div>
         </div>
 

@@ -3,6 +3,7 @@ export type IssueFrontmatter = {
   season: number;
   week: string; // display label, e.g. "Preseason", "Week 1", "Championship"
   date: string; // ISO date, used for sorting
+  revision?: string;
   subtitle?: string;
   description: string;
   byline?: string;

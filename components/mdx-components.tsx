@@ -15,9 +15,9 @@ function Table(props: TableHTMLAttributes<HTMLTableElement>) {
   );
 }
 
-export const bracketTag = "<ChampionshipBracket />";
-
 export const issueSections = [
+  { id: "chat", label: "From the Chat", heading: "From the Chat" },
+  { id: "wrapped", label: "Sleeper Wrapped", heading: "Sleeper Wrapped" },
   { id: "recaps", label: "Recaps", heading: "The Damage" },
   { id: "standings", label: "Standings", heading: "Final Regular-Season Standings" },
   { id: "race", label: "Playoff preview", heading: "PLAYOFF POSTURE" },
@@ -31,9 +31,13 @@ export const mdxComponents: MDXComponents = {
   ChampionshipBracket,
   h2({ children, ...props }) {
     const section = issueSections.find(({ heading }) =>
-      heading && typeof children === "string" && children.startsWith(heading)
+      heading && typeof children === "string" && children.toLowerCase().startsWith(heading.toLowerCase())
     );
     return <h2 id={section?.id} {...props}>{children}</h2>;
+  },
+  h3({ children, ...props }) {
+    const wrapped = typeof children === "string" && children.startsWith("Sleeper Wrapped");
+    return <h3 id={wrapped ? "wrapped" : undefined} {...props}>{children}</h3>;
   },
   PullQuote,
   StatGrid,

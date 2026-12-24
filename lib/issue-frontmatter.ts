@@ -52,7 +52,7 @@ export function parseIssue(raw: string, filePath: string): Issue {
     fail('"date" must be a real calendar date.');
   }
 
-  for (const key of ["subtitle", "byline"] as const) {
+  for (const key of ["subtitle", "byline", "revision"] as const) {
     if (data[key] !== undefined && typeof data[key] !== "string") {
       fail(`"${key}" must be a string when present.`);
     }

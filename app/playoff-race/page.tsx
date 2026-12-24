@@ -4,7 +4,8 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import Container from "@/components/Container";
 import ChampionshipBracket from "@/components/ChampionshipBracket";
-import { bracketTag, mdxComponents } from "@/components/mdx-components";
+import { mdxComponents } from "@/components/mdx-components";
+import { findBracket, week15 } from "@/lib/championship-bracket";
 import { getAllIssues } from "@/lib/issues";
 import { getPlayoffSnapshots } from "@/lib/playoff-race";
 import { formatDate } from "@/lib/format";
@@ -23,7 +24,8 @@ export default async function PlayoffRacePage({
   const { edition } = await searchParams;
   const snapshots = getPlayoffSnapshots(getAllIssues());
   const selected = snapshots.find((snapshot) => snapshot.id === edition) ?? snapshots[0];
-  const hasBracket = selected?.content.includes(bracketTag);
+  const bracket = selected && findBracket(selected.content);
+  const hasBracket = !!bracket;
   const singleSeason = snapshots.every((item) => item.season === selected?.season);
 
   return (
@@ -37,7 +39,9 @@ export default async function PlayoffRacePage({
         </h1>
         {hasBracket ? (
           <p className="mt-3 text-sm text-ink-muted">
-            Build your bracket and see how each matchup went in the regular season.
+            {bracket.edition === week15
+              ? "Two results are in. Three picks are yours."
+              : "Build your bracket and see how each matchup went in the regular season."}
           </p>
         ) : (
           <>
@@ -80,7 +84,7 @@ export default async function PlayoffRacePage({
           {hasBracket ? (
             <div key={selected.id} className="mx-auto mt-6 max-w-2xl">
               <h2 className="sr-only">{selected.season} championship bracket</h2>
-              <ChampionshipBracket />
+              <ChampionshipBracket edition={bracket.edition} />
             </div>
           ) : null}
 
@@ -90,7 +94,9 @@ export default async function PlayoffRacePage({
                 {selected.season} &middot; {selected.week}
               </h2>
               <p className="text-xs text-ink-muted">
-                Published <time dateTime={selected.date}>{formatDate(selected.date)}</time>
+                {selected.revision ? "Edition of " : "Published "}
+                <time dateTime={selected.date}>{formatDate(selected.date)}</time>
+                {selected.revision && <> · {selected.revision}</>}
               </p>
             </div>
             <p className="mt-2 text-sm text-ink-muted">
@@ -121,7 +127,7 @@ export default async function PlayoffRacePage({
               <h2 className="!mt-0">{selected.heading.replace(/^PLAYOFF POSTURE\s*[—–:·-]?\s*/i, "")}</h2>
             ) : null}
             <MDXRemote
-              source={selected.content.replace(bracketTag, "")}
+              source={bracket ? selected.content.replace(bracket.tag, "") : selected.content}
               components={mdxComponents}
               options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
             />

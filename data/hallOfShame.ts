@@ -20,6 +20,7 @@ export const hallOfShameEntries: HallOfShameEntry[] = [
       "Six-point passing touchdowns, one-point interceptions, and a portrait worthy of the new administration. Welcome to Joel's new America.",
       "Week 2 update — September 23, 2026: Joel followed the portrait with a league-high 170.90 and an 82.02-point win over Sam. He is 2–0 and has climbed to second in the power rankings. The exhibit keeps acquiring evidence.",
       "Week 3 update — September 30, 2026: Kyle beat Joel 140.49–139.48. The regime fell by 1.01, despite Joel posting the week's third-highest score. He remains second in the power rankings. The portrait stays; the unbeaten record does not.",
+      "Week 15 update · December 23, 2026. Joel outscored Kyle 402.18–399.98 over their three meetings. Kyle handed him his first loss in September and his last in December. The commissioner won by 2.20 on the one scoreboard he forgot to install.",
     ],
     image: {
       src: "/images/joel-supreme-commissioner.png",
@@ -38,6 +39,7 @@ export const hallOfShameEntries: HallOfShameEntry[] = [
         label: "Week 3: The Regime Falls by 1.01.",
         href: "/issues/2026/week-3",
       },
+      { label: "The quarterfinals", href: "/issues/2026/week-15" },
     ],
   },
   {

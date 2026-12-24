@@ -14,6 +14,26 @@ export const gameIds = ["q1", "q2", "s1", "s2", "final"] as const;
 export type GameId = (typeof gameIds)[number];
 export type Picks = Partial<Record<GameId, Seed>>;
 
+// One snapshot per published bracket. The original, unversioned tag is
+// Week 14, when every game was still open.
+export const week15 = "2026-week-15";
+export const quarterfinals = {
+  q1: { winner: 4, scores: [147.99, 121.78] },
+  q2: { winner: 6, scores: [126.20, 143.77] },
+} as const;
+
+export const week15Winners: Readonly<Picks> = {
+  q1: quarterfinals.q1.winner,
+  q2: quarterfinals.q2.winner,
+};
+
+export function findBracket(content: string) {
+  const tag = `<ChampionshipBracket edition="${week15}" />`;
+  if (content.includes(tag)) return { tag, edition: week15 };
+  const original = "<ChampionshipBracket />";
+  if (content.includes(original)) return { tag: original, edition: undefined };
+}
+
 type Game = {
   label: string;
   slots: readonly [Seed | GameId, Seed | GameId];
@@ -51,7 +71,8 @@ export function participants(id: GameId, picks: Picks): [Seed | undefined, Seed 
   return [resolve(a), resolve(b)];
 }
 
-export function togglePick(picks: Picks, id: GameId, seed: Seed): Picks {
+export function togglePick(picks: Picks, id: GameId, seed: Seed, locked: Readonly<Picks> = {}): Picks {
+  if (locked[id]) return picks;
   const [a, b] = participants(id, picks);
   if (!a || !b || (seed !== a && seed !== b)) return picks;
   const next = { ...picks };

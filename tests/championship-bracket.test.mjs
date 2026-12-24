@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
-import { gameIds, meetingsFor, participants, teams, togglePick } from "../lib/championship-bracket.ts";
+import { findBracket, gameIds, meetingsFor, participants, quarterfinals, teams, togglePick, week15, week15Winners } from "../lib/championship-bracket.ts";
 import { parseIssue } from "../lib/issue-frontmatter.ts";
 import { getPlayoffSnapshots } from "../lib/playoff-race.ts";
 
@@ -18,6 +18,47 @@ test("Week 14 embeds one championship board and preserves the earlier forecast",
   assert.doesNotMatch(field.content, /Final Power Rankings|The 2027 Rookie Draft/);
   for (const [seed, team] of Object.entries(teams)) {
     assert.ok(field.content.includes(`| ${seed} | ${team.name} | ${team.record} |`));
+  }
+});
+
+test("Week 15 advances the bracket without changing past snapshots", () => {
+  const snapshots = getPlayoffSnapshots([9, 10, 11, 12, 13, 14, 15].map(week => {
+    const file = `content/issues/2026/week-${week}.mdx`;
+    return parseIssue(fs.readFileSync(file, "utf8"), file);
+  }));
+  assert.equal(snapshots.length, 7);
+  const [semis, field, ...forecasts] = snapshots;
+  assert.equal(semis.id, week15);
+  const board = findBracket(semis.content);
+  assert.equal(board.edition, week15);
+  assert.doesNotMatch(semis.content.replace(board.tag, ""), /ChampionshipBracket|The Wire|LOOKING AHEAD/);
+  assert.equal(findBracket(field.content).tag, "<ChampionshipBracket />");
+  assert.ok(forecasts.every(item => !findBracket(item.content)));
+  for (const [id, result] of Object.entries(quarterfinals)) {
+    const seeds = participants(id, {});
+    const winner = result.scores[0] > result.scores[1] ? 0 : 1;
+    assert.equal(seeds[winner], week15Winners[id]);
+    for (const [i, seed] of seeds.entries()) {
+      assert.ok(semis.content.includes(`${seed} ${teams[seed].name} ${result.scores[i].toFixed(2)}`));
+      assert.deepEqual(togglePick(week15Winners, id, seed, week15Winners), week15Winners);
+    }
+  }
+});
+
+test("all eight Week 15 paths start from the same two results and clear invalid champions", () => {
+  assert.deepEqual(participants("s1", week15Winners), [1, 4]);
+  assert.deepEqual(participants("s2", week15Winners), [2, 6]);
+  const choose = (state, id, team) => togglePick(state, id, team, week15Winners);
+  const paths = ["s1", "s2", "final"].reduce((states, id) =>
+    states.flatMap(state => participants(id, state).map(seed => choose(state, id, seed))), [week15Winners]);
+  assert.equal(new Set(paths.map(p => JSON.stringify(p))).size, 8);
+  for (const p of paths) {
+    assert.deepEqual([p.q1, p.q2], [4, 6]);
+    assert.ok([p.s1, p.s2].includes(p.final));
+    assert.equal(choose(p, "s1", p.s1).final, undefined);
+    const flip = choose(p, "s2", p.s2 === 2 ? 6 : 2);
+    assert.equal(flip.final, p.final === p.s2 ? undefined : p.final);
+    assert.deepEqual(choose(choose(p, "s1", p.s1), "s2", p.s2), week15Winners);
   }
 });
 

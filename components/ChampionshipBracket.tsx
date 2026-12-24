@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import {
-  gameIds, games, meetingsFor, participants, teams, togglePick,
+  gameIds, games, meetingsFor, participants, quarterfinals, teams, togglePick, week15, week15Winners,
   type GameId, type Picks, type Seed,
 } from "@/lib/championship-bracket";
 import styles from "./ChampionshipBracket.module.css";
@@ -52,6 +52,28 @@ interface GameProps {
   id: GameId;
   picks: Picks;
   onPick: (id: GameId, seed: Seed) => void;
+}
+
+function CompletedGame({ id }: { id: keyof typeof quarterfinals }) {
+  const { winner, scores } = quarterfinals[id];
+  const margin = Math.abs(scores[0] - scores[1]).toFixed(2);
+  return (
+    <div className={styles.game} data-game={id} role="group" aria-label={games[id].label}>
+      <div className={styles.gameTitle}>{games[id].label}<span>Final</span></div>
+      <div className={styles.rows} data-rows="">
+        {participants(id, {}).map((seed, i) => seed && (
+          <div key={seed} data-pos={i} className={styles.team} data-winner={seed === winner}>
+            <span className={styles.seed}>{seed}</span>
+            <span className={styles.name}>{teams[seed].name}</span>
+            <span className={styles.score}>{scores[i].toFixed(2)}</span>
+          </div>
+        ))}
+      </div>
+      <div className={styles.note}>
+        {teams[winner].name} by {margin} · Advances to face {id === "q1" ? teams[1].name : teams[2].name}
+      </div>
+    </div>
+  );
 }
 
 function Game({ id, picks, onPick }: GameProps) {
@@ -118,7 +140,7 @@ function connect(board: HTMLDivElement) {
       const y = start.bottom - base.top;
       path.setAttribute("d", `M${x1} ${y}V${y + 15}H${x2}V${end.top - base.top}`);
     } else {
-      const row = source.querySelector('[aria-pressed="true"]') ?? source.querySelector("[data-rows]");
+      const row = source.querySelector('[aria-pressed="true"], [data-winner="true"]') ?? source.querySelector("[data-rows]");
       const destination = target.querySelector(`[data-pos="${position}"]`);
       if (!row || !destination) continue;
       const start = row.getBoundingClientRect();
@@ -131,11 +153,14 @@ function connect(board: HTMLDivElement) {
   }
 }
 
-export default function ChampionshipBracket() {
-  const [picks, setPicks] = useState<Picks>({});
+export default function ChampionshipBracket({ edition }: { edition?: string }) {
+  const semis = edition === week15;
+  const locked: Readonly<Picks> = semis ? week15Winners : {};
+  const openGames = gameIds.filter(id => !locked[id]);
+  const [picks, setPicks] = useState<Picks>(locked);
   const [announcement, setAnnouncement] = useState("");
   const boardRef = useRef<HTMLDivElement>(null);
-  const count = Object.keys(picks).length;
+  const count = openGames.filter(id => picks[id]).length;
   const champion = picks.final && teams[picks.final].name;
 
   useEffect(() => {
@@ -149,17 +174,17 @@ export default function ChampionshipBracket() {
   }, [picks]);
 
   function choose(id: GameId, seed: Seed) {
-    const next = togglePick(picks, id, seed);
+    const next = togglePick(picks, id, seed, locked);
     setPicks(next);
     const cleared = gameIds.some((g) => g !== id && picks[g] && !next[g]);
     setAnnouncement(
       `${games[id].label} · ${teams[seed].name} ${next[id] ? "selected" : "removed"}. ` +
-      `${Object.keys(next).length} of 5 picks.` + (cleared ? " Affected picks cleared." : "")
+      `${openGames.filter(g => next[g]).length} of ${openGames.length} picks.` + (cleared ? " Affected picks cleared." : "")
     );
   }
 
   function reset() {
-    setPicks({});
+    setPicks(locked);
     setAnnouncement("All picks cleared.");
     boardRef.current?.querySelector("button")?.focus({ preventScroll: true });
   }
@@ -167,16 +192,19 @@ export default function ChampionshipBracket() {
   return (
     <section id="bracket" className={styles.shell} aria-label="2026 championship bracket">
       <div className={styles.heading}>
-        <h3>Six teams. <i>One title.</i></h3>
-        <p>Deco and Alex have the weekend off. The rest of us have a problem.</p>
+        <h3>{semis ? <>Four left. <i>Three games.</i></> : <>Six teams. <i>One title.</i></>}</h3>
+        <p>{semis ? "Deco and Alex got a week off. Kyle and I got a second week."
+          : "Deco and Alex have the weekend off. The rest of us have a problem."}</p>
       </div>
       <div className={styles.tools}>
-        <div><strong>Pick the winners.</strong> Try a path to the title. Your picks stay on this page.</div>
+        <div>{semis
+          ? <><strong>Week 15 is final.</strong> Pick the two semifinal winners and your champion. Picks stay on this page.</>
+          : <><strong>Pick the winners.</strong> Try a path to the title. Your picks stay on this page.</>}</div>
         <div className={styles.choice}>
           <span className={styles.meter} aria-hidden="true">
-            {gameIds.map((id, i) => <i key={id} className={i < count ? styles.on : undefined} />)}
+            {openGames.map((id, i) => <i key={id} className={i < count ? styles.on : undefined} />)}
           </span>
-          <span className={styles.count}>{count} of 5 picks</span>
+          <span className={styles.count}>{count} of {openGames.length} picks</span>
           <button className={styles.reset} type="button" disabled={!count} onClick={reset}>
             <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeLinejoin="round"
               strokeLinecap="round" strokeWidth="2" aria-hidden="true">
@@ -211,7 +239,9 @@ export default function ChampionshipBracket() {
               </div>
             ) : (
               <div className={styles.games}>
-                {ids.map((id) => <Game key={id} id={id} picks={picks} onPick={choose} />)}
+                {ids.map((id) => semis && (id === "q1" || id === "q2")
+                  ? <CompletedGame key={id} id={id} />
+                  : <Game key={id} id={id} picks={picks} onPick={choose} />)}
               </div>
             )}
           </div>
@@ -219,8 +249,9 @@ export default function ChampionshipBracket() {
       </div>
       <span className="sr-only" role="status" aria-atomic="true">{announcement}</span>
       <div className={styles.foot}>
-        <span>Final seeds · Records through Week 14 · Dec 16, 2026</span>
-        <span>Same league. New receipts.</span>
+        <span>{semis ? "Seeds and records through Week 14 · Results through Week 15"
+          : "Final seeds · Records through Week 14 · Dec 16, 2026"}</span>
+        <span>{semis ? "December 24, 2026" : "Same league. New receipts."}</span>
       </div>
     </section>
   );

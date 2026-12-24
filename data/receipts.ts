@@ -11,12 +11,12 @@ export const receipts: Receipt[] = [
     owner: "Dalton Speers",
     date: "August 31, 2026",
     updateLabel: "Latest update",
-    updateDate: "December 16, 2026",
+    updateDate: "December 23, 2026",
     context:
       'Speers ranked himself third and Joel seventh in the 2026 preseason issue, with Joel just outside his projected playoff six.',
     outcome:
-      "Joel won their Week 1 matchup 163.02–120.15, a 42.87-point response. Speers moved to sixth in the Week 1 power rankings; Joel climbed to third. JP then beat Speers 135.72–103.01 in Week 2. Through two weeks, Speers is 0–2 with 223.16 points, ninth in the standings and eighth in the power rankings. That quote remains available on a website I helped create. Week 3 update — September 30: Speers has his first win, a 1–2 record and 329.56 points, but sits ninth in the power rankings. Week 4 update — October 7: Speers lost 124.05–103.00 to Kyle, fell to 1–3 and remains ninth in the power rankings. The preseason quote is still doing more work than the team. Week 5 update — October 14: Speers beat Brandon 202.53–80.89, improved to 2–3 and remains ninth in the standings and power rankings. The season’s first 200-point score is a substantial counterpoint; the preseason third-place prediction remains open. Week 6 update — October 21: Speers beat Hutch 110.29–110.16, improved to 3–3, and moved to sixth in the standings and eighth in the power rankings. The preseason third-place call remains open. Week 7 update — October 28: Speers beat Jacob 107.36–99.85 for his third straight win, improving to 4–3 and sixth in the standings. This edition places him seventh in the power rankings. The preseason third-place call remains open. Week 8 update — November 4: Speers beat Jordan 132.11–71.89 for his fourth straight win, improving to 5–3 and sixth in the standings. This edition ranks him sixth. The preseason third-place prediction remains open. Week 9 update — November 11: Speers beat Matt 160.30–119.80 for his fifth straight win. His 6–3 record and 1,145.15 points put him fifth in the standings. The preseason third-place prediction remains open. Week 10 update — November 18: Alex beat Speers 153.48–125.19, ending his five-game winning streak. Speers is 6–4 and sixth in the standings with 1,270.34 points. The preseason third-place prediction remains open. Week 11 update — November 25: Deco beat Speers 119.10–111.89, handing Speers his second consecutive loss. Speers is 6–5 and sixth in the standings with 1,382.23 points. The preseason third-place prediction remains open. Week 12 update — December 2: Speers beat Joel 127.90–112.32, ending his two-game losing streak. Speers is 7–5 and sixth in the standings with 1,510.13 points. The preseason third-place prediction remains open. Week 13 update — December 9: Speers beat JP 124.22–81.11, improving to 8–5 and securing the sixth playoff place. He remains sixth in the standings with 1,634.35 points. The preseason third-place prediction remains open. Week 14 update — December 16: Speers beat Sam 109.89–83.34 and finished the regular season 9–5 with 1,744.24 points and the fourth playoff seed. Joel finished 10–4 with 1,893.49 points and the third seed. The original preseason rankings of Speers third and Joel seventh remain on the record; postseason results are still pending.",
-    status: "Regular season complete — Speers fourth, Joel third; postseason still open.",
+      "Joel won their Week 1 matchup 163.02–120.15, a 42.87-point response. Speers moved to sixth in the Week 1 power rankings; Joel climbed to third. JP then beat Speers 135.72–103.01 in Week 2. Through two weeks, Speers is 0–2 with 223.16 points, ninth in the standings and eighth in the power rankings. That quote remains available on a website I helped create. Week 3 update — September 30: Speers has his first win, a 1–2 record and 329.56 points, but sits ninth in the power rankings. Week 4 update — October 7: Speers lost 124.05–103.00 to Kyle, fell to 1–3 and remains ninth in the power rankings. The preseason quote is still doing more work than the team. Week 5 update — October 14: Speers beat Brandon 202.53–80.89, improved to 2–3 and remains ninth in the standings and power rankings. The season’s first 200-point score is a substantial counterpoint; the preseason third-place prediction remains open. Week 6 update — October 21: Speers beat Hutch 110.29–110.16, improved to 3–3, and moved to sixth in the standings and eighth in the power rankings. The preseason third-place call remains open. Week 7 update — October 28: Speers beat Jacob 107.36–99.85 for his third straight win, improving to 4–3 and sixth in the standings. This edition places him seventh in the power rankings. The preseason third-place call remains open. Week 8 update — November 4: Speers beat Jordan 132.11–71.89 for his fourth straight win, improving to 5–3 and sixth in the standings. This edition ranks him sixth. The preseason third-place prediction remains open. Week 9 update — November 11: Speers beat Matt 160.30–119.80 for his fifth straight win. His 6–3 record and 1,145.15 points put him fifth in the standings. The preseason third-place prediction remains open. Week 10 update — November 18: Alex beat Speers 153.48–125.19, ending his five-game winning streak. Speers is 6–4 and sixth in the standings with 1,270.34 points. The preseason third-place prediction remains open. Week 11 update — November 25: Deco beat Speers 119.10–111.89, handing Speers his second consecutive loss. Speers is 6–5 and sixth in the standings with 1,382.23 points. The preseason third-place prediction remains open. Week 12 update — December 2: Speers beat Joel 127.90–112.32, ending his two-game losing streak. Speers is 7–5 and sixth in the standings with 1,510.13 points. The preseason third-place prediction remains open. Week 13 update — December 9: Speers beat JP 124.22–81.11, improving to 8–5 and securing the sixth playoff place. He remains sixth in the standings with 1,634.35 points. The preseason third-place prediction remains open. Week 14 update — December 16: Speers beat Sam 109.89–83.34 and finished the regular season 9–5 with 1,744.24 points and the fourth playoff seed. Joel finished 10–4 with 1,893.49 points and the third seed. The original preseason rankings of Speers third and Joel seventh remain on the record; postseason results are still pending. Week 15 update · December 23. I had Joel seventh and myself third in August. He finished third in the regular season. I finished fourth. Kyle knocked Joel out 143.77–126.20 and I advanced 147.99–121.78 over Jacob. I’m going to need another week to decide which part of this I’d like to take credit for.",
+    status: "Regular season complete — Joel third, Speers fourth. Speers advanced to the semifinals.",
     links: [
       { label: "The 2026 Season Preview", href: "/issues/2026/preseason" },
       {
@@ -54,6 +54,7 @@ export const receipts: Receipt[] = [
       { label: "The Week 12 results", href: "/issues/2026/week-12" },
       { label: "The Week 13 results", href: "/issues/2026/week-13" },
       { label: "The Week 14 results", href: "/issues/2026/week-14" },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ],
   },
   {
@@ -137,12 +138,12 @@ export const receipts: Receipt[] = [
     owner: "Dalton Speers",
     date: "September 23, 2026",
     updateLabel: "Latest update",
-    updateDate: "December 16, 2026",
+    updateDate: "December 23, 2026",
     context:
       "The post-Week-2 waiver run awarded Mitchell to Speers for $25, with Baltimore's defense dropped. His offer was $20 higher than the next bidder's. The other two claims failed and cost nothing.",
     outcome:
-      "Speers also spent $1 on Spencer Shrader that morning, leaving $74 of his $100 budget. After Week 2, the team was 0–2; Mitchell's return was still to come. If we're keeping JP's paperwork, we're keeping mine. Week 3 update — September 30: Mitchell scored zero outside the starting lineup. The $1 Shrader scored 19.70 inside it. Week 4 update — October 7: Mitchell supplied a second consecutive zero outside the lineup. Speers is 1–3 with $54 remaining after the Joe Mixon claim. The useful dollar has introduced itself; Mitchell's long-term return remains open. Week 5 update — October 14: Mitchell supplied a third consecutive zero outside the lineup and remains week to week after a hand procedure, per NFL reporting on October 14. Speers is 2–3 with $54 remaining. The injury does not settle the long-term return. Week 6 update — October 21: Mitchell supplied a fourth consecutive zero outside the starting lineup since the $25 acquisition. The $1 Spencer Shrader has supplied 67.40 across four starts. Speers is 3–3 with $54 remaining. The medical timetable is not updated by this scoring receipt. Week 7 update — October 28: Mitchell recorded his fifth consecutive zero outside the starting lineup since the $25 acquisition. The $1 Spencer Shrader purchase added 4.30 in his fifth start, bringing that return to 71.70. Speers is 4–3 with $50 remaining. Week 8 update — November 4: Mitchell ended five consecutive zeroes with 26.45 outside Speers’ starting lineup. His rostered total since the $25 acquisition is 26.45, with no starting points. The $1 Shrader scored 1.00 in his sixth start, bringing his starting return to 72.70. Speers is 5–3 with $50 remaining. Week 9 update — November 11: Mitchell made his first start since the $25 acquisition and scored zero. His seven-week rostered total is 26.45, all outside the starting lineup. The $1 Shrader scored 17.60 in his seventh straight start, bringing his starting total to 90.30. Speers is 6–3 with $38 remaining. Week 10 update — November 18: Mitchell scored 8.15 outside Speers’ starting lineup. His eight-week rostered total is 34.60, with zero counted in his one start. The $1 Shrader scored 8.10 in his eighth consecutive start, bringing his starting total to 98.40. Speers is 6–4 with $38 remaining. Week 11 update — November 25: Mitchell scored 4.50 in Speers’ starting lineup, his first counted points since the $25 acquisition. His nine-week rostered total is 39.10, with 4.50 counted across two starts. The $1 Shrader scored 3.40 in his ninth consecutive start, bringing his starting total to 101.80. Speers is 6–5 with $38 remaining. Week 12 update — December 2: Mitchell scored 14.75 outside Speers’ starting lineup. His ten-week rostered total is 53.85, with 4.50 counted across two starts. The $1 Shrader scored 16.10 in his tenth consecutive start, bringing his starting total to 117.90. Speers is 7–5 with $38 remaining. Week 13 update — December 9: Mitchell recorded zero outside Speers’ starters. His eleven-week rostered total remains 53.85, with 4.50 counted across two starts. Shrader was on bye and outside the starting lineup; the $1 acquisition remains at 117.90 counted across ten starts. Speers is 8–5 with $38 remaining. Week 14 update — December 16: Mitchell scored 6.85 outside Speers’ starters. His twelve-week rostered total is 60.70, with 4.50 counted across two starts. The $1 Shrader scored 8.90 in the lineup, bringing his counted return to 126.80 across eleven starts. Speers finished the regular season 9–5 with $38 remaining; his failed $15 Sean Tucker claim on December 16 cost nothing.",
-    status: "Open — long-term return still developing.",
+      "Speers also spent $1 on Spencer Shrader that morning, leaving $74 of his $100 budget. After Week 2, the team was 0–2; Mitchell's return was still to come. If we're keeping JP's paperwork, we're keeping mine. Week 3 update — September 30: Mitchell scored zero outside the starting lineup. The $1 Shrader scored 19.70 inside it. Week 4 update — October 7: Mitchell supplied a second consecutive zero outside the lineup. Speers is 1–3 with $54 remaining after the Joe Mixon claim. The useful dollar has introduced itself; Mitchell's long-term return remains open. Week 5 update — October 14: Mitchell supplied a third consecutive zero outside the lineup and remains week to week after a hand procedure, per NFL reporting on October 14. Speers is 2–3 with $54 remaining. The injury does not settle the long-term return. Week 6 update — October 21: Mitchell supplied a fourth consecutive zero outside the starting lineup since the $25 acquisition. The $1 Spencer Shrader has supplied 67.40 across four starts. Speers is 3–3 with $54 remaining. The medical timetable is not updated by this scoring receipt. Week 7 update — October 28: Mitchell recorded his fifth consecutive zero outside the starting lineup since the $25 acquisition. The $1 Spencer Shrader purchase added 4.30 in his fifth start, bringing that return to 71.70. Speers is 4–3 with $50 remaining. Week 8 update — November 4: Mitchell ended five consecutive zeroes with 26.45 outside Speers’ starting lineup. His rostered total since the $25 acquisition is 26.45, with no starting points. The $1 Shrader scored 1.00 in his sixth start, bringing his starting return to 72.70. Speers is 5–3 with $50 remaining. Week 9 update — November 11: Mitchell made his first start since the $25 acquisition and scored zero. His seven-week rostered total is 26.45, all outside the starting lineup. The $1 Shrader scored 17.60 in his seventh straight start, bringing his starting total to 90.30. Speers is 6–3 with $38 remaining. Week 10 update — November 18: Mitchell scored 8.15 outside Speers’ starting lineup. His eight-week rostered total is 34.60, with zero counted in his one start. The $1 Shrader scored 8.10 in his eighth consecutive start, bringing his starting total to 98.40. Speers is 6–4 with $38 remaining. Week 11 update — November 25: Mitchell scored 4.50 in Speers’ starting lineup, his first counted points since the $25 acquisition. His nine-week rostered total is 39.10, with 4.50 counted across two starts. The $1 Shrader scored 3.40 in his ninth consecutive start, bringing his starting total to 101.80. Speers is 6–5 with $38 remaining. Week 12 update — December 2: Mitchell scored 14.75 outside Speers’ starting lineup. His ten-week rostered total is 53.85, with 4.50 counted across two starts. The $1 Shrader scored 16.10 in his tenth consecutive start, bringing his starting total to 117.90. Speers is 7–5 with $38 remaining. Week 13 update — December 9: Mitchell recorded zero outside Speers’ starters. His eleven-week rostered total remains 53.85, with 4.50 counted across two starts. Shrader was on bye and outside the starting lineup; the $1 acquisition remains at 117.90 counted across ten starts. Speers is 8–5 with $38 remaining. Week 14 update — December 16: Mitchell scored 6.85 outside Speers’ starters. His twelve-week rostered total is 60.70, with 4.50 counted across two starts. The $1 Shrader scored 8.90 in the lineup, bringing his counted return to 126.80 across eleven starts. Speers finished the regular season 9–5 with $38 remaining; his failed $15 Sean Tucker claim on December 16 cost nothing. Week 15 update · December 23. Mitchell scored 6.40 outside my quarterfinal lineup. He’s at 67.10 rostered points and 4.50 counted in two starts. Spencer Shrader’s 2.00 brings the $1 kicker to 128.80 counted in twelve starts.",
+    status: "Open — 4.50 counted for Mitchell. Speers faces Deco next.",
     links: [
       {
         label: "Five Correct Picks. One Personal Problem.",
@@ -171,6 +172,7 @@ export const receipts: Receipt[] = [
       { label: "The Week 12 results", href: "/issues/2026/week-12" },
       { label: "The Week 13 results", href: "/issues/2026/week-13" },
       { label: "The Week 14 results", href: "/issues/2026/week-14" },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ],
   },
   {
@@ -181,12 +183,12 @@ export const receipts: Receipt[] = [
     owner: "Evan DeCovich",
     date: "September 30, 2026",
     updateLabel: "Latest update",
-    updateDate: "December 16, 2026",
+    updateDate: "December 23, 2026",
     context:
       "The post-Week-3 waiver run awarded Gordon to Deco, with Justice Hill dropped. His winning offer was $23 higher than the next bidder's. The other three claims failed and cost nothing.",
     outcome:
-      "Deco has $39 of his $100 budget remaining. Week 4 update — October 7: Gordon scored 18.72 outside Deco's starting lineup. The production exists; the receipt still has not produced a starting point for Deco. Week 5 update — October 14: Gordon scored 16.24 in Deco’s starting lineup, his first starting return since the claim. Deco is 4–1 and has $37 remaining after a $2 Kansas City defense claim. The purchase is now producing starting points; the long-term verdict stays open. Week 6 update — October 21: Gordon scored zero outside Deco’s lineup. His Week 4–6 rostered total is 34.96, with 16.24 counted in his one start. Deco is 4–2 with $37 remaining. No unrostered earlier-week scores are implied. Week 7 update — October 28: Gordon scored 19.80 in Deco’s starting lineup. His rostered Week 4–7 total is 54.76, with 36.04 counted across two starts. Deco is 5–2 with $37 remaining. These totals cover the rostered post-acquisition period, not untracked earlier games. Week 8 update — November 4: Gordon scored 8.42 outside Deco’s starting lineup. His rostered Week 4–8 total is 63.18, with 36.04 counted across two starts. Deco is 5–3 with $37 remaining. Earlier unrostered games are not included. Week 9 update — November 11: Gordon scored 8.18 outside Deco’s starters. From his Week 4 acquisition through Week 9 he has 71.36 rostered points, with 36.04 counted across two starts. Deco is 6–3 with $37 remaining. Week 10 update — November 18: Gordon scored 16.10 in Deco’s starting lineup in a 125.84–117.44 win over Joel. From his Week 4 acquisition through Week 10 he has 87.46 rostered points, with 52.14 counted across three starts. Deco is 7–3 with $37 remaining. Week 11 update — November 25: Gordon scored 8.58 in Deco’s starting lineup in a 119.10–111.89 win over Speers. From his Week 4 acquisition through Week 11 he has 96.04 rostered points, with 60.72 counted across four starts. Deco is 8–3 with $37 remaining. Week 12 update — December 2: Gordon scored 17.08 in Deco’s starting lineup in a 121.48–94.13 win over Sam. From his Week 4 acquisition through Week 12 he has 113.12 rostered points, with 77.80 counted across five starts. Deco is 9–3 with $37 remaining. Week 13 update — December 9: Gordon scored 5.16 outside Deco’s starters in the 148.53–82.86 win over Kyle. From his Week 4 acquisition through Week 13 he has 118.28 rostered points, with 77.80 counted across five starts. Deco is 10–3 with $37 remaining. Week 14 update — December 16: Gordon recorded zero outside Deco’s starters in the 143.68–125.36 win over Brandon. From his Week 4 acquisition through Week 14 he has 118.28 rostered points, with 77.80 counted across five starts. Deco finished 11–3 with the first seed and $37 remaining.",
-    status: "Open — dynasty return still developing.",
+      "Deco has $39 of his $100 budget remaining. Week 4 update — October 7: Gordon scored 18.72 outside Deco's starting lineup. The production exists; the receipt still has not produced a starting point for Deco. Week 5 update — October 14: Gordon scored 16.24 in Deco’s starting lineup, his first starting return since the claim. Deco is 4–1 and has $37 remaining after a $2 Kansas City defense claim. The purchase is now producing starting points; the long-term verdict stays open. Week 6 update — October 21: Gordon scored zero outside Deco’s lineup. His Week 4–6 rostered total is 34.96, with 16.24 counted in his one start. Deco is 4–2 with $37 remaining. No unrostered earlier-week scores are implied. Week 7 update — October 28: Gordon scored 19.80 in Deco’s starting lineup. His rostered Week 4–7 total is 54.76, with 36.04 counted across two starts. Deco is 5–2 with $37 remaining. These totals cover the rostered post-acquisition period, not untracked earlier games. Week 8 update — November 4: Gordon scored 8.42 outside Deco’s starting lineup. His rostered Week 4–8 total is 63.18, with 36.04 counted across two starts. Deco is 5–3 with $37 remaining. Earlier unrostered games are not included. Week 9 update — November 11: Gordon scored 8.18 outside Deco’s starters. From his Week 4 acquisition through Week 9 he has 71.36 rostered points, with 36.04 counted across two starts. Deco is 6–3 with $37 remaining. Week 10 update — November 18: Gordon scored 16.10 in Deco’s starting lineup in a 125.84–117.44 win over Joel. From his Week 4 acquisition through Week 10 he has 87.46 rostered points, with 52.14 counted across three starts. Deco is 7–3 with $37 remaining. Week 11 update — November 25: Gordon scored 8.58 in Deco’s starting lineup in a 119.10–111.89 win over Speers. From his Week 4 acquisition through Week 11 he has 96.04 rostered points, with 60.72 counted across four starts. Deco is 8–3 with $37 remaining. Week 12 update — December 2: Gordon scored 17.08 in Deco’s starting lineup in a 121.48–94.13 win over Sam. From his Week 4 acquisition through Week 12 he has 113.12 rostered points, with 77.80 counted across five starts. Deco is 9–3 with $37 remaining. Week 13 update — December 9: Gordon scored 5.16 outside Deco’s starters in the 148.53–82.86 win over Kyle. From his Week 4 acquisition through Week 13 he has 118.28 rostered points, with 77.80 counted across five starts. Deco is 10–3 with $37 remaining. Week 14 update — December 16: Gordon recorded zero outside Deco’s starters in the 143.68–125.36 win over Brandon. From his Week 4 acquisition through Week 14 he has 118.28 rostered points, with 77.80 counted across five starts. Deco finished 11–3 with the first seed and $37 remaining. Week 15 update · December 23. Gordon recorded zero on Deco’s bye. The return since the Week 4 claim stays at 118.28 rostered points, with 77.80 counted in five starts. A separate $12 claim for Green Bay left Deco with $25.",
+    status: "Open — 77.80 counted across five starts.",
     links: [
       {
         label: "The Regime Falls by 1.01.",
@@ -211,6 +213,7 @@ export const receipts: Receipt[] = [
       { label: "The Week 12 results", href: "/issues/2026/week-12" },
       { label: "The Week 13 results", href: "/issues/2026/week-13" },
       { label: "The Week 14 results", href: "/issues/2026/week-14" },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ],
   },
   {
@@ -570,11 +573,11 @@ export const receipts: Receipt[] = [
     "isQuote": false,
     "date": "November 21, 2026",
     "updateLabel": "Latest update",
-    "updateDate": "December 16, 2026",
+    "updateDate": "December 23, 2026",
     "quote": "Deco acquired Tony Pollard from Matt for Deco’s own 2027 and 2028 second-round picks.",
     "context": "The trade completed November 21 at 7:51 a.m. Central. Sleeper transaction 1429595277282545664 and the current pick-ownership snapshot record the two original Deco selections moving to Matt. This was the first completed league trade in the retrieved season feeds since August 5.",
-    "outcome": "Pollard scored 13.68 in Deco’s Week 11 starting lineup in a 119.10–111.89 win over Speers. Matt owns the two future seconds. Neither selection has been used. Week 12 update — December 2: Pollard scored 13.30 outside Deco’s starting lineup in the win over Sam. Since the November 21 trade, he has 26.98 rostered points, with 13.68 counted in one start. Matt still owns Deco’s original 2027 and 2028 second-round picks. Neither selection has been used. Week 13 update — December 9: Pollard scored 15.16 in Deco’s starting lineup in the win over Kyle. Since the November 21 trade, he has 42.14 rostered points, with 28.84 counted across two starts. Deco has won all three games since the trade. Matt still owns Deco’s original 2027 and 2028 second-round picks; neither selection has been used. Week 14 update — December 16: Pollard scored 23.74 in Deco’s starting lineup in the win over Brandon. Since the November 21 trade, he has 65.88 rostered points, with 52.58 counted across three starts. Deco has won all four games since the trade and finished 11–3 with the first seed. Matt still owns Deco’s original 2027 and 2028 second-round picks; neither selection has been used.",
-    "status": "Open — 65.88 rostered points and 52.58 counted across three starts. Future draft returns remain pending.",
+    "outcome": "Pollard scored 13.68 in Deco’s Week 11 starting lineup in a 119.10–111.89 win over Speers. Matt owns the two future seconds. Neither selection has been used. Week 12 update — December 2: Pollard scored 13.30 outside Deco’s starting lineup in the win over Sam. Since the November 21 trade, he has 26.98 rostered points, with 13.68 counted in one start. Matt still owns Deco’s original 2027 and 2028 second-round picks. Neither selection has been used. Week 13 update — December 9: Pollard scored 15.16 in Deco’s starting lineup in the win over Kyle. Since the November 21 trade, he has 42.14 rostered points, with 28.84 counted across two starts. Deco has won all three games since the trade. Matt still owns Deco’s original 2027 and 2028 second-round picks; neither selection has been used. Week 14 update — December 16: Pollard scored 23.74 in Deco’s starting lineup in the win over Brandon. Since the November 21 trade, he has 65.88 rostered points, with 52.58 counted across three starts. Deco has won all four games since the trade and finished 11–3 with the first seed. Matt still owns Deco’s original 2027 and 2028 second-round picks; neither selection has been used. Week 15 update · December 23. Pollard put up 19.80 on Deco’s bye. That makes 85.68 rostered points since the trade. The 52.58 counted in three starts stays put. Matt still owns Deco’s 2027 and 2028 seconds.",
+    "status": "Open — 52.58 counted across three starts. Both picks remain outstanding.",
     "links": [
       {
         "label": "The Week 11 results",
@@ -591,6 +594,7 @@ export const receipts: Receipt[] = [
       { label: "The Week 12 results", href: "/issues/2026/week-12" },
       { label: "The Week 13 results", href: "/issues/2026/week-13" },
       { label: "The Week 14 results", href: "/issues/2026/week-14" },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ]
   },
   {
@@ -623,11 +627,11 @@ export const receipts: Receipt[] = [
     "isQuote": false,
     "date": "November 26, 2026",
     "updateLabel": "Latest update",
-    "updateDate": "December 16, 2026",
+    "updateDate": "December 23, 2026",
     "quote": "Alex acquired Mike Evans from Jordan for Jaxson Dart and Alex’s own 2029 second-round pick.",
     "context": "The trade completed November 26 at 9:16 a.m. Central. Sleeper transaction 1431697005473701888 records Evans moving to Alex, Dart moving to Jordan, and Alex’s original 2029 second moving to Jordan. The current pick-ownership snapshot confirms the transfer.",
-    "outcome": "Evans scored 5.40 in Alex’s Week 12 starting lineup in a 139.77–131.28 loss to Kyle. Dart recorded zero outside Jordan’s starters and is on his fantasy reserve list at the December 2 cutoff. The 2029 selection has not been used. Week 13 update — December 9: Evans scored 8.40 in Alex’s starting lineup in the 113.27–57.35 loss to Brandon. His two-week post-trade return is 13.80, all counted across two starts. Dart recorded zero outside Jordan’s starters again and remains on his current fantasy reserve list. Jordan still owns Alex’s original 2029 second-round pick, which has not been used. Week 14 update — December 16: Evans scored 2.55 in Alex’s starting lineup in the 153.52–108.79 loss to Hutch. His three-week post-trade return is 16.35, all counted across three starts. Dart recorded zero outside Jordan’s starters again and remains on his current fantasy reserve list. Jordan still owns Alex’s original 2029 second-round pick, which has not been used. Alex finished 10–4 with the second seed and a first-round bye.",
-    "status": "Open — 16.35 counted across Evans’ three starts for Alex; Dart and the future pick remain part of the unresolved return.",
+    "outcome": "Evans scored 5.40 in Alex’s Week 12 starting lineup in a 139.77–131.28 loss to Kyle. Dart recorded zero outside Jordan’s starters and is on his fantasy reserve list at the December 2 cutoff. The 2029 selection has not been used. Week 13 update — December 9: Evans scored 8.40 in Alex’s starting lineup in the 113.27–57.35 loss to Brandon. His two-week post-trade return is 13.80, all counted across two starts. Dart recorded zero outside Jordan’s starters again and remains on his current fantasy reserve list. Jordan still owns Alex’s original 2029 second-round pick, which has not been used. Week 14 update — December 16: Evans scored 2.55 in Alex’s starting lineup in the 153.52–108.79 loss to Hutch. His three-week post-trade return is 16.35, all counted across three starts. Dart recorded zero outside Jordan’s starters again and remains on his current fantasy reserve list. Jordan still owns Alex’s original 2029 second-round pick, which has not been used. Alex finished 10–4 with the second seed and a first-round bye. Week 15 update · December 23. Evans scored 15.35 during Alex’s bye, bringing the post-trade total to 31.70 rostered and 16.35 counted in three starts. Jordan still holds Alex’s 2029 second.",
+    "status": "Open — 16.35 counted for Alex. Dart and the future pick remain part of the return.",
     "links": [
       {
         "label": "The Week 12 results",
@@ -643,6 +647,7 @@ export const receipts: Receipt[] = [
       },
       { label: "The Week 13 results", href: "/issues/2026/week-13" },
       { label: "The Week 14 results", href: "/issues/2026/week-14" },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ]
   },
   {
@@ -652,11 +657,11 @@ export const receipts: Receipt[] = [
     "isQuote": false,
     "date": "December 2, 2026",
     "updateLabel": "Latest update",
-    "updateDate": "December 16, 2026",
+    "updateDate": "December 23, 2026",
     "quote": "Alex paid $24 of his original $100 FAAB budget for Joe Milton.",
     "context": "The December 2 waiver run awarded Milton to Alex for $24, with Kimani Vidal dropped. A separate $16 Milton claim under Alex’s same account failed, as did his $6 Stafford claim; neither failed claim cost FAAB. This is not evidence that another owner bid $16 for Milton.",
-    "outcome": "The acquisition occurred after Week 12. Alex has $48 remaining at the December 2 reporting cutoff; Milton’s return for Alex begins with the new acquisition. Week 13 update — December 9: Milton scored 16.20 outside Alex’s historical starting lineup in the first week after the $24 acquisition. The post-acquisition return is 16.20 rostered points and zero counted starts or points. Alex remains at $48 FAAB. The earlier failed $16 Milton claim was Alex’s own separate claim and cost nothing; the successful purchase remains $24. Week 14 update — December 16: Milton scored 3.12 outside Alex’s historical starting lineup. His two-week post-acquisition return is 19.32 rostered points and zero counted starts or points. The successful acquisition still cost $24; Alex’s earlier separate failed $16 Milton claim cost nothing. Alex now has $21 FAAB after a separate $27 Sean Tucker claim on December 16.",
-    "status": "Open — $24 spent; 19.32 rostered points and zero counted across two post-acquisition weeks.",
+    "outcome": "The acquisition occurred after Week 12. Alex has $48 remaining at the December 2 reporting cutoff; Milton’s return for Alex begins with the new acquisition. Week 13 update — December 9: Milton scored 16.20 outside Alex’s historical starting lineup in the first week after the $24 acquisition. The post-acquisition return is 16.20 rostered points and zero counted starts or points. Alex remains at $48 FAAB. The earlier failed $16 Milton claim was Alex’s own separate claim and cost nothing; the successful purchase remains $24. Week 14 update — December 16: Milton scored 3.12 outside Alex’s historical starting lineup. His two-week post-acquisition return is 19.32 rostered points and zero counted starts or points. The successful acquisition still cost $24; Alex’s earlier separate failed $16 Milton claim cost nothing. Alex now has $21 FAAB after a separate $27 Sean Tucker claim on December 16. Week 15 update · December 23. Milton scored 25.04 during Alex’s bye. He’s at 44.36 rostered points, zero counted starts and zero counted points since the $24 purchase. Philadelphia placed Milton on injured reserve December 23, ending his season.",
+    "status": "2026 return — $24 spent, 44.36 rostered, zero counted.",
     "links": [
       {
         "label": "The Week 12 results",
@@ -668,6 +673,8 @@ export const receipts: Receipt[] = [
       },
       { label: "The Week 13 results", href: "/issues/2026/week-13" },
       { label: "The Week 14 results", href: "/issues/2026/week-14" },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
+      { label: "Philadelphia placed Milton on injured reserve December 23", href: "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson" },
     ]
   },
   {
@@ -700,11 +707,11 @@ export const receipts: Receipt[] = [
     "isQuote": false,
     "date": "December 9, 2026",
     "updateLabel": "Latest update",
-    "updateDate": "December 16, 2026",
+    "updateDate": "December 23, 2026",
     "quote": "Jacob paid $20 of his original $100 FAAB budget for Sione Vaki.",
     "context": "Sleeper transaction 1436195377022787584 completed December 9 at 2:04:44 a.m. Central, awarding Vaki to Jacob for $20 and dropping Cincinnati’s defense. The acquisition occurred after Week 13.",
-    "outcome": "Jacob’s remaining budget moved from $73 to $53. Vaki’s return for Jacob begins with this acquisition; no earlier NFL or league points are credited to it. Week 14 update — December 16: Vaki scored 5.96 in Jacob’s historical starting lineup in his first week after the $20 acquisition. Jacob lost to Matt 158.48–118.43. The initial return is 5.96 rostered points, all counted in one start. Jacob now has $38 FAAB after a separate $15 Raheim Sanders claim on December 16.",
-    "status": "Open — $20 spent; 5.96 counted in the first post-acquisition start.",
+    "outcome": "Jacob’s remaining budget moved from $73 to $53. Vaki’s return for Jacob begins with this acquisition; no earlier NFL or league points are credited to it. Week 14 update — December 16: Vaki scored 5.96 in Jacob’s historical starting lineup in his first week after the $20 acquisition. Jacob lost to Matt 158.48–118.43. The initial return is 5.96 rostered points, all counted in one start. Jacob now has $38 FAAB after a separate $15 Raheim Sanders claim on December 16. Week 15 update · December 23. Jacob dropped Vaki for Kansas City’s defense on December 17. Vaki’s $20 stint lasted one counting game and returned 5.96. Kansas City scored 8.00 in the quarterfinal.",
+    "status": "Closed — $20 for 5.96 counted in one start before the drop.",
     "links": [
       {
         "label": "The Week 13 results",
@@ -715,6 +722,7 @@ export const receipts: Receipt[] = [
         "href": "https://api.sleeper.app/v1/league/1386354593331437568/transactions/14"
       },
       { label: "The Week 14 results", href: "/issues/2026/week-14" },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ]
   },
   {
@@ -747,11 +755,11 @@ export const receipts: Receipt[] = [
     isQuote: false,
     date: "December 16, 2026",
     updateLabel: "Latest update",
-    updateDate: "December 16, 2026",
+    updateDate: "December 23, 2026",
     quote: "Alex paid $27 of his original $100 FAAB budget for Sean Tucker.",
     context: "Sleeper transaction 1438744469418541056 completed December 16 at 2:04:10 a.m. Central, awarding Tucker to Alex for $27 and dropping Isiah Pacheco. Speers’ separate $15 Tucker claim failed because another owner claimed the player and cost nothing.",
-    outcome: "Alex’s remaining budget moved from $48 to $21. Pacheco had supplied 9.40 in Alex’s Week 14 starting lineup after a free Sunday acquisition; that earlier return is Pacheco’s, not Tucker’s. Tucker’s return begins with the December 16 acquisition.",
-    status: "Open — $27 spent after Week 14; post-acquisition return pending.",
+    outcome: "Alex’s remaining budget moved from $48 to $21. Pacheco had supplied 9.40 in Alex’s Week 14 starting lineup after a free Sunday acquisition; that earlier return is Pacheco’s, not Tucker’s. Tucker’s return begins with the December 16 acquisition. Week 15 update · December 23. Tucker scored 22.98 on Alex’s bye. The $27 purchase gets its first chance to help Alex win a game against Kyle. Alex still has $21.",
+    status: "Open — 22.98 rostered points on the bye, zero counted.",
     links: [
       {
         label: "The Week 14 results",
@@ -760,7 +768,8 @@ export const receipts: Receipt[] = [
       {
         label: "Sleeper waiver records, December 16",
         href: "https://api.sleeper.app/v1/league/1386354593331437568/transactions/14"
-      }
+      },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ]
   },
   {
@@ -770,11 +779,11 @@ export const receipts: Receipt[] = [
     isQuote: false,
     date: "December 16, 2026",
     updateLabel: "Latest update",
-    updateDate: "December 16, 2026",
+    updateDate: "December 23, 2026",
     quote: "Jacob paid $15 of his original $100 FAAB budget for Raheim Sanders.",
     context: "Sleeper transaction 1438757161286004736 completed December 16 at 2:04:10 a.m. Central, awarding Sanders to Jacob for $15 and dropping Devin Singletary. The acquisition occurred after Week 14.",
-    outcome: "Jacob’s remaining budget moved from $53 to $38. Sanders’ return for Jacob begins with the December 16 acquisition; no earlier points are credited to it.",
-    status: "Open — $15 spent after Week 14; post-acquisition return pending.",
+    outcome: "Jacob’s remaining budget moved from $53 to $38. Sanders’ return for Jacob begins with the December 16 acquisition; no earlier points are credited to it. Week 15 update · December 23. Sanders scored 12.08 outside Jacob’s starting lineup in the 147.99–121.78 quarterfinal loss to Speers. The $15 claim returned zero counted points before Jacob’s title run ended.",
+    status: "2026 title run complete — 12.08 rostered, zero counted. Dynasty return remains open.",
     links: [
       {
         label: "The Week 14 results",
@@ -783,7 +792,8 @@ export const receipts: Receipt[] = [
       {
         label: "Sleeper waiver records, December 16",
         href: "https://api.sleeper.app/v1/league/1386354593331437568/transactions/14"
-      }
+      },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ]
   },
   {
@@ -793,10 +803,10 @@ export const receipts: Receipt[] = [
     isQuote: true,
     date: "December 16, 2026",
     updateLabel: "Latest update",
-    updateDate: "December 16, 2026",
+    updateDate: "December 23, 2026",
     quote: "Worst trade ever.",
     context: "Speers drafted Jordan Whittington at 3.01 in 2024. Jordan VanRoekel took Bucky Irving at 3.05. On October 29, 2025, Speers sent VanRoekel Kenneth Walker III, Zach Charbonnet, the 2027 firsts originally belonging to Brandon and Speers, and Speers’ 2028 first for Irving and Tyjae Spears. The remark came in the December 16 conversation about Irving’s possible retirement.",
-    outcome: "Irving led Speers with 250.16 counted points in 13 starts this regular season. VanRoekel still holds all three firsts. His Week 14 win included 17.34 from Charbonnet. Walker contributed 10.52 to Joel’s lineup. The quote records a reaction, with the draft picks still to come and Irving’s future unresolved.",
+    outcome: "Irving led Speers with 250.16 counted points in 13 starts this regular season. VanRoekel still holds all three firsts. His Week 14 win included 17.34 from Charbonnet. Walker contributed 10.52 to Joel’s lineup. The quote records a reaction, with the draft picks still to come and Irving’s future unresolved. Week 15 update · December 23. Irving and Tyjae Spears were both outside my quarterfinal lineup. Kenneth Walker III scored 27.30 in Joel’s loss to Kyle. Jordan still owns all three firsts from the trade. I’m in the semifinals and still paying him.",
     status: "Open — three firsts outstanding.",
     links: [
       {
@@ -814,7 +824,60 @@ export const receipts: Receipt[] = [
       {
         label: "The Week 14 results",
         href: "/issues/2026/week-14"
-      }
+      },
+      { label: "The Week 15 results", href: "/issues/2026/week-15" },
     ]
+  },
+  {
+    id: "speers-week-15-picks-2026",
+    owner: "Dalton Speers",
+    placeholder: false,
+    isQuote: false,
+    date: "December 16, 2026",
+    updateLabel: "Outcome recorded",
+    updateDate: "December 23, 2026",
+    quote: "The Week 15 title picks went 1–1. That puts the recorded 2026 ledger at 54–26.",
+    context: "The December 16 edition picked Jacob and Kyle. The regular-season ledger closed at 53–25 and retains the October 28 draft published November 3 and December 2 draft published December 4 timing qualifications. Only the two championship quarterfinals count.",
+    outcome: "Kyle beat Joel 143.77–126.20. I picked Jacob to beat me, then beat him 147.99–121.78. I’ll take the loss on paper.",
+    status: "Resolved — 1–1 in the quarterfinals, 54–26 overall.",
+    links: [
+      { label: "Published picks", href: "/issues/2026/week-14" },
+      { label: "Quarterfinal results", href: "/issues/2026/week-15" },
+    ],
+  },
+  {
+    id: "deco-green-bay-faab-2026",
+    owner: "Evan DeCovich",
+    placeholder: false,
+    isQuote: false,
+    date: "December 23, 2026",
+    updateLabel: "Latest update",
+    updateDate: "December 23, 2026",
+    quote: "Deco spent $12 of his original $100 budget on Green Bay’s defense.",
+    context: "At 2:04:59 a.m. Central on December 23, Deco added Green Bay and dropped Matt Gay. Sleeper files the transaction under leg 15. The claim cleared after the quarterfinals.",
+    outcome: "Deco went from $37 to $25. Green Bay’s first chance to score for him comes in the semifinal against Speers.",
+    status: "Open — $12 spent. First game pending.",
+    links: [
+      { label: "The Week 15 edition", href: "/issues/2026/week-15" },
+      { label: "Wednesday waivers", href: "https://api.sleeper.app/v1/league/1386354593331437568/transactions/15" },
+    ],
+  },
+  {
+    id: "jacob-six-field-goals-2026",
+    owner: "Jacob Loughman",
+    placeholder: false,
+    isQuote: true,
+    date: "Week 15 league chat",
+    updateLabel: "Verified",
+    updateDate: "December 24, 2026",
+    quote: "I need Gibbs to drain six 50 yarders",
+    context: "Jacob was answering my request for six of ’em from Spencer Shrader.",
+    outcome: "Gibbs scored 31.78 playing running back. I still won by 26.21. Give Jacob five hypothetical 50-yard field goals on top of that and he loses by 1.21. Give him all six and he beats me by 3.79.",
+    status: "Resolved — He had the number right. Indianapolis never gave my guy a try.",
+    links: [
+      { label: "From the Chat", href: "/issues/2026/week-15" },
+      { label: "Quarterfinal scores", href: "https://api.sleeper.app/v1/league/1386354593331437568/matchups/15" },
+      { label: "Shrader’s game log", href: "https://www.colts.com/team/players-roster/spencer-shrader/logs/2026/reg/" },
+    ],
   },
 ];

@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
-import { findBracket, gameIds, meetingsFor, participants, quarterfinals, teams, togglePick, week15, week15Winners } from "../lib/championship-bracket.ts";
+import {
+  findBracket, gameIds, meetingsFor, participants, quarterfinals, results, teams, togglePick,
+  week15, week15Winners, week16, week16Winners,
+} from "../lib/championship-bracket.ts";
 import { parseIssue } from "../lib/issue-frontmatter.ts";
 import { getPlayoffSnapshots } from "../lib/playoff-race.ts";
 
@@ -59,6 +62,42 @@ test("all eight Week 15 paths start from the same two results and clear invalid 
     const flip = choose(p, "s2", p.s2 === 2 ? 6 : 2);
     assert.equal(flip.final, p.final === p.s2 ? undefined : p.final);
     assert.deepEqual(choose(choose(p, "s1", p.s1), "s2", p.s2), week15Winners);
+  }
+});
+
+test("Week 16 locks all four results and leaves only the title up to readers", () => {
+  const [title, semis, field] = getPlayoffSnapshots([14, 15, 16].map(week => {
+    const file = `content/issues/2026/week-${week}.mdx`;
+    return parseIssue(fs.readFileSync(file, "utf8"), file);
+  }));
+  assert.equal(title.id, week16);
+  const board = findBracket(title.content);
+  assert.equal(board.edition, week16);
+  assert.doesNotMatch(title.content.replace(board.tag, ""), /ChampionshipBracket|The Wire|LOOKING AHEAD/);
+  assert.equal(findBracket(semis.content).edition, week15);
+  assert.equal(findBracket(field.content).edition, undefined);
+  const locked = week16Winners;
+  assert.deepEqual(locked, { q1: 4, q2: 6, s1: 4, s2: 2 });
+  assert.deepEqual(participants("final", locked), [4, 2]);
+  assert.deepEqual(meetingsFor(4, 2), [[10, 153.48, 125.19]]);
+  for (const [game, { scores }] of Object.entries(results)) {
+    const seeds = participants(game, locked);
+    const win = scores[0] > scores[1] ? 0 : 1;
+    assert.equal(seeds[win], locked[game]);
+    if (game in quarterfinals) {
+      assert.deepEqual(scores, quarterfinals[game].scores);
+    } else {
+      assert.ok(title.content.includes(`${scores[win].toFixed(2)}–${scores[1 - win].toFixed(2)}`));
+    }
+    for (const seed of seeds) assert.equal(togglePick(locked, game, seed, locked), locked);
+  }
+  const pick = (state, seed) => togglePick(state, "final", seed, locked);
+  assert.equal(pick(locked, 1), locked);
+  for (const [seed, other] of [[2, 4], [4, 2]]) {
+    const picked = pick(locked, seed);
+    assert.deepEqual(picked, { ...locked, final: seed });
+    assert.deepEqual(pick(picked, seed), locked);
+    assert.equal(pick(picked, other).final, other);
   }
 });
 

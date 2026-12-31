@@ -51,6 +51,7 @@ export const hallOfShameEntries: HallOfShameEntry[] = [
       "Seattle had already declined to sign Joe Mixon following a physical. Speers still won the Wednesday waiver claim for $20, dropping San Francisco's defense.",
       "At 2:06 p.m. Central that same day, Speers dropped Mixon. The transaction produced zero points, no FAAB refund and one immediate admission in league chat: ‘That was a ridiculous $20 FAAB spend.’",
       "The player is gone. The $20 is gone. The receipt is permanent.",
+      "Week 16 update · December 30, 2026. The last time I won a $20 claim I kept the guy for twelve hours, two minutes and thirty-one seconds and told everybody my season was fucked. I won another $20 claim this morning. Brevyn Spann-Ford, make it to 2:08 this afternoon and you’ll have beaten Joe Mixon by twenty-five seconds.",
     ],
     links: [
       {
@@ -61,6 +62,7 @@ export const hallOfShameEntries: HallOfShameEntry[] = [
         label: "View the receipt →",
         href: "/receipts#speers-joe-mixon-faab-2026",
       },
+      { label: "The semifinal issue", href: "/issues/2026/week-16" },
     ],
   },
   {

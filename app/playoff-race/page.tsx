@@ -5,7 +5,7 @@ import remarkGfm from "remark-gfm";
 import Container from "@/components/Container";
 import ChampionshipBracket from "@/components/ChampionshipBracket";
 import { mdxComponents } from "@/components/mdx-components";
-import { findBracket, week15 } from "@/lib/championship-bracket";
+import { findBracket, week15, week16 } from "@/lib/championship-bracket";
 import { getAllIssues } from "@/lib/issues";
 import { getPlayoffSnapshots } from "@/lib/playoff-race";
 import { formatDate } from "@/lib/format";
@@ -39,7 +39,9 @@ export default async function PlayoffRacePage({
         </h1>
         {hasBracket ? (
           <p className="mt-3 text-sm text-ink-muted">
-            {bracket.edition === week15
+            {bracket.edition === week16
+              ? "Four games in the books. One pick left. Who wins it all?"
+              : bracket.edition === week15
               ? "Two results are in. Three picks are yours."
               : "Build your bracket and see how each matchup went in the regular season."}
           </p>

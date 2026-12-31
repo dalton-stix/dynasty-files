@@ -17,9 +17,16 @@ export type Picks = Partial<Record<GameId, Seed>>;
 // One snapshot per published bracket. The original, unversioned tag is
 // Week 14, when every game was still open.
 export const week15 = "2026-week-15";
+export const week16 = "2026-week-16";
 export const quarterfinals = {
   q1: { winner: 4, scores: [147.99, 121.78] },
   q2: { winner: 6, scores: [126.20, 143.77] },
+} as const;
+
+export const results = {
+  ...quarterfinals,
+  s1: { winner: 4, scores: [105.97, 111.04] },
+  s2: { winner: 2, scores: [141.96, 138.37] },
 } as const;
 
 export const week15Winners: Readonly<Picks> = {
@@ -27,9 +34,17 @@ export const week15Winners: Readonly<Picks> = {
   q2: quarterfinals.q2.winner,
 };
 
+export const week16Winners: Readonly<Picks> = {
+  ...week15Winners,
+  s1: results.s1.winner,
+  s2: results.s2.winner,
+};
+
 export function findBracket(content: string) {
-  const tag = `<ChampionshipBracket edition="${week15}" />`;
-  if (content.includes(tag)) return { tag, edition: week15 };
+  for (const edition of [week16, week15]) {
+    const tag = `<ChampionshipBracket edition="${edition}" />`;
+    if (content.includes(tag)) return { tag, edition };
+  }
   const original = "<ChampionshipBracket />";
   if (content.includes(original)) return { tag: original, edition: undefined };
 }
